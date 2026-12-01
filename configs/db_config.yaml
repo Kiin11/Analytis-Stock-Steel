@@ -1,0 +1,23 @@
+database:
+  url_env_var: "DATABASE_URL"
+  host_env_var: "PGHOST"
+  port_env_var: "PGPORT"
+  user_env_var: "PGUSER"
+  password_env_var: "PGPASSWORD"
+  name_env_var: "PGDATABASE"
+  default_db_name: "hpg_thesis_dw"
+
+schema:
+  equities_table: "market_equity_daily"
+  macro_table: "global_macro_daily"
+  etl_log_table: "etl_ingestion_log"
+  master_view: "vw_hpg_master_daily"
+  master_view_alias: "vw_hpg_master_dataset"
+  quality_audit_view: "vw_data_quality_audit"
+
+etl:
+  upsert_chunk_size: 1000
+  sql_init_file: "sql/01_init_schema.sql"
+  sql_master_view_file: "sql/02_create_master_view.sql"
+  master_parquet_path: "data/processed/master_dataset.parquet"
+  audit_report_path: "reports/metrics/phase1_data_audit.json"

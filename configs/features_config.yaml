@@ -1,0 +1,64 @@
+data_universe:
+  target_ticker: "HPG"
+  equity_tickers:
+    - "HPG"
+    - "HSG"
+    - "NKG"
+    - "VNINDEX"
+  macro_factors:
+    - "IRON_ORE"
+    - "COKING_COAL"
+    - "HRC_STEEL"
+    - "USDVND"
+    - "DXY"
+  start_date: "2018-01-01"
+  end_date: "2026-06-30"
+  macro_pre_buffer_start: "2017-12-15"
+  strict_us_lag_for_dxy: true
+  import_dir: "data/import"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  master_parquet_path: "data/processed/master_dataset.parquet"
+  features_parquet_path: "data/processed/features.parquet"
+
+technical_indicators:
+  rsi:
+    window: 14
+  stochastic:
+    k_window: 14
+    d_window: 3
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+  ema_windows: [10, 20, 50]
+  sma_windows: [20, 60]
+  bollinger_bands:
+    window: 20
+    std: 2.0
+  atr:
+    window: 14
+  obv: true
+  include_log_return: true
+  warmup_drop: true
+
+stationarity:
+  adf_regression: "c"
+  adf_autolag: "AIC"
+  significance_level: 0.05
+  acf_pacf_lags: 40
+  figure_dpi: 300
+  output_dir: "experiments/stationarity"
+  price_column: "hpg_close"
+  return_column: "hpg_log_return"
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  scaler_type: "minmax"
+  feature_range: [0, 1]
+  target_price_column: "hpg_close"
+  forecast_horizon: 1
+  direction_threshold: 0.005
+  output_dir: "data/processed/splits"
