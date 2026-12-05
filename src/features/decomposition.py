@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import gc
 import hashlib
 import json
@@ -24,6 +25,7 @@ from vmdpy import VMD
 
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -676,3 +678,43 @@ def run_decomposition_benchmark(
 
     logger.info("Decomposition benchmark complete -> %s", csv_path)
     return benchmark_df
+
+
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 2 Task T2.4 WT/VMD decomposition."""
+    parser = argparse.ArgumentParser(
+        description="Run Phase 2 Task T2.4: causal sliding-window WT/VMD decomposition."
+    )
+    parser.add_argument(
+        "--models-config",
+        type=str,
+        default="models_config.yaml",
+        help="Model YAML config filename under configs/ or path (default: models_config.yaml).",
+    )
+    parser.add_argument(
+        "--features-config",
+        type=str,
+        default="features_config.yaml",
+        help="Feature YAML config filename under configs/ or path (default: features_config.yaml).",
+    )
+    parser.add_argument(
+        "--force-recompute",
+        action="store_true",
+        help="Ignore existing decomposition caches and recompute all WT/VMD windows.",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T2.4 causal sliding-window WT/VMD decomposition."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+    run_decomposition_benchmark(
+        models_config_path=args.models_config,
+        features_config_path=args.features_config,
+        force_recompute=args.force_recompute,
+    )
+
+
+if __name__ == "__main__":
+    main()

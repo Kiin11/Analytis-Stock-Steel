@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Any
@@ -13,6 +14,7 @@ from sqlalchemy import text
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.db import get_engine
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -651,3 +653,43 @@ def run_feature_engineering(
         out_path,
     )
     return features_df
+
+
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 2 Task T2.1 feature engineering."""
+    parser = argparse.ArgumentParser(
+        description="Run Phase 2 Task T2.1: technical indicators & log-returns."
+    )
+    parser.add_argument(
+        "--features-config",
+        type=str,
+        default="features_config.yaml",
+        help="Feature YAML config filename under configs/ or path (default: features_config.yaml).",
+    )
+    parser.add_argument(
+        "--db-config",
+        type=str,
+        default="db_config.yaml",
+        help="Database YAML config filename under configs/ or path (default: db_config.yaml).",
+    )
+    parser.add_argument(
+        "--from-db",
+        action="store_true",
+        help="Load master dataset directly from PostgreSQL view instead of Parquet snapshot.",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T2.1 technical indicators and log-return engineering."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+    run_feature_engineering(
+        features_config_path=args.features_config,
+        db_config_path=args.db_config,
+        from_db=args.from_db,
+    )
+
+
+if __name__ == "__main__":
+    main()

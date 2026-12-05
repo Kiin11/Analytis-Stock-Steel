@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from dataclasses import dataclass
 from pathlib import Path
@@ -15,6 +16,7 @@ from sklearn.preprocessing import MinMaxScaler, StandardScaler
 from src.features.technical_indicators import get_hpg_model_feature_columns
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -440,3 +442,28 @@ def run_temporal_split_and_scale(
         output_dir=split_cfg.get("output_dir", "data/processed/splits"),
     )
     return bundle
+
+
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 2 Task T2.3 temporal splitting and scaling."""
+    parser = argparse.ArgumentParser(
+        description="Run Phase 2 Task T2.3: chronological 70/15/15 split & Train-only scaling."
+    )
+    parser.add_argument(
+        "--features-config",
+        type=str,
+        default="features_config.yaml",
+        help="Feature YAML config filename under configs/ or path (default: features_config.yaml).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T2.3 chronological split and scaling."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+    run_temporal_split_and_scale(features_config_path=args.features_config)
+
+
+if __name__ == "__main__":
+    main()
