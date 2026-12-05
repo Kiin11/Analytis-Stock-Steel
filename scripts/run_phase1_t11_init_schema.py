@@ -11,7 +11,12 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.utils.config import load_yaml_config
-from src.utils.db import execute_sql_file, get_engine
+from src.utils.db import (
+    ensure_database_exists,
+    execute_sql_file,
+    get_database_url,
+    get_engine,
+)
 from src.utils.logger import get_logger
 from src.utils.seed import GLOBAL_SEED, set_global_seed
 
@@ -39,7 +44,9 @@ def main(argv: list[str] | None = None) -> None:
 
     db_cfg = load_yaml_config(args.db_config)
     sql_init_file = db_cfg["etl"]["sql_init_file"]
-    engine = get_engine()
+    db_url = get_database_url(args.db_config)
+    ensure_database_exists(db_url)
+    engine = get_engine(db_url)
     execute_sql_file(engine, sql_init_file)
     logger.info("Task T1.1 completed: initialized PostgreSQL schema from %s.", sql_init_file)
 

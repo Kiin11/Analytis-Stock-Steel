@@ -9,9 +9,10 @@ from typing import Any
 
 import pandas as pd
 import psycopg2
+from psycopg2 import sql as psql
 from psycopg2.extras import execute_values
 from sqlalchemy import create_engine
-from sqlalchemy.engine import Engine
+from sqlalchemy.engine import Engine, make_url
 
 from src.utils.config import load_env, load_yaml_config, resolve_project_path
 from src.utils.logger import get_logger
@@ -61,6 +62,50 @@ def get_engine(db_url: str | None = None) -> Engine:
     """
     target_url = db_url or get_database_url()
     return create_engine(target_url, future=True, pool_pre_ping=True)
+
+
+def ensure_database_exists(
+    db_url: str | None = None,
+    maintenance_db: str = "postgres",
+) -> bool:
+    """Create the target PostgreSQL database if it does not already exist.
+
+    Connects to ``maintenance_db`` on the same PostgreSQL server with autocommit
+    enabled and runs ``CREATE DATABASE`` when the target database is missing.
+
+    Args:
+        db_url: Optional explicit SQLAlchemy URL; defaults to :func:`get_database_url`.
+        maintenance_db: Existing maintenance database used for the admin connection.
+
+    Returns:
+        ``True`` if the database was created, ``False`` if it already existed.
+    """
+    target_url = make_url(db_url or get_database_url())
+    target_db = target_url.database
+    if not target_db or target_db == maintenance_db:
+        return False
+
+    admin_url = target_url.set(database=maintenance_db)
+    admin_engine = create_engine(admin_url, future=True, isolation_level="AUTOCOMMIT")
+    try:
+        with admin_engine.connect() as conn:
+            driver_conn = conn.connection.driver_connection
+            with driver_conn.cursor() as cur:
+                cur.execute(
+                    "SELECT 1 FROM pg_database WHERE datname = %s;",
+                    (target_db,),
+                )
+                if cur.fetchone() is not None:
+                    logger.info("PostgreSQL database '%s' already exists.", target_db)
+                    return False
+
+                cur.execute(
+                    psql.SQL("CREATE DATABASE {}").format(psql.Identifier(target_db))
+                )
+                logger.info("Created PostgreSQL database '%s'.", target_db)
+                return True
+    finally:
+        admin_engine.dispose()
 
 
 def execute_sql_file(engine: Engine, sql_path: str | Path) -> None:
