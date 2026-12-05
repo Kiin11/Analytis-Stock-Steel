@@ -27,3 +27,21 @@
 2026-12-05 19:58:00 | INFO     | src.utils.db | PostgreSQL database 'hpg_thesis_dw' already exists.
 2026-12-05 19:58:01 | INFO     | src.utils.db | Executed SQL file successfully: D:\github\Analytis-Stock-Steel\sql\01_init_schema.sql
 2026-12-05 19:58:01 | INFO     | __main__ | Task T1.1 completed: initialized PostgreSQL schema from sql/01_init_schema.sql.
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2018.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2019.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2020.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2021.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2022.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2023.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2024.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
+2026-12-05 19:59:14 | INFO     | src.etl.fetch_vn_equities | Saved HPG (2112 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_HPG.csv
+2026-12-05 19:59:15 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for HSG from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-05 19:59:15 | INFO     | src.etl.fetch_vn_equities | Saved HSG (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_HSG.csv
+2026-12-05 19:59:16 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for NKG from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-05 19:59:16 | INFO     | src.etl.fetch_vn_equities | Saved NKG (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_NKG.csv
+2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for VNINDEX from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Saved VNINDEX (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_VNINDEX.csv
+2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Saved equity metadata -> D:\github\Analytis-Stock-Steel\data\raw\equities_sources_metadata.json

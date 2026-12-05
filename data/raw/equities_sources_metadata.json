@@ -1,0 +1,38 @@
+{
+  "HPG": {
+    "ticker": "HPG",
+    "rows": 2112,
+    "first_date": "2018-01-02",
+    "last_date": "2026-06-30",
+    "data_source": "cafef_excel",
+    "min_adj_close": 4990.0,
+    "max_adj_close": 29690.0
+  },
+  "HSG": {
+    "ticker": "HSG",
+    "rows": 2127,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "data_source": "vndirect_api",
+    "min_adj_close": 2321.0,
+    "max_adj_close": 29370.0
+  },
+  "NKG": {
+    "ticker": "NKG",
+    "rows": 2127,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "data_source": "vndirect_api",
+    "min_adj_close": 2047.0,
+    "max_adj_close": 31844.0
+  },
+  "VNINDEX": {
+    "ticker": "VNINDEX",
+    "rows": 2127,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "data_source": "vndirect_api",
+    "min_adj_close": 659.21,
+    "max_adj_close": 1927.94
+  }
+}
