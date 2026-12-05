@@ -1,0 +1,47 @@
+{
+  "rows_analyzed": 2053,
+  "first_date": "2018-04-04",
+  "last_date": "2026-06-30",
+  "significance_level": 0.05,
+  "hpg_close_adf": {
+    "adf_statistic": -1.2588251159878145,
+    "p_value": 0.647793176710139,
+    "used_lag": 14,
+    "n_obs": 2038,
+    "crit_1pct": -3.4335627358346366,
+    "crit_5pct": -2.862959228246899,
+    "crit_10pct": -2.567525534009848,
+    "is_stationary": false,
+    "conclusion": "Non-stationary (fail to reject H0 at alpha=0.05)"
+  },
+  "hpg_close_diff1_adf": {
+    "adf_statistic": -10.889686061132643,
+    "p_value": 1.2341726276454712e-19,
+    "used_lag": 13,
+    "n_obs": 2038,
+    "crit_1pct": -3.4335627358346366,
+    "crit_5pct": -2.862959228246899,
+    "crit_10pct": -2.567525534009848,
+    "is_stationary": true,
+    "conclusion": "Stationary (reject H0 at alpha=0.05)"
+  },
+  "hpg_log_return_adf": {
+    "adf_statistic": -43.993702707093064,
+    "p_value": 0.0,
+    "used_lag": 0,
+    "n_obs": 2052,
+    "crit_1pct": -3.4335407890723353,
+    "crit_5pct": -2.862949538431738,
+    "crit_10pct": -2.567520374711687,
+    "is_stationary": true,
+    "conclusion": "Stationary (reject H0 at alpha=0.05)"
+  },
+  "artifacts": {
+    "descriptive_stats_csv": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\descriptive_stats.csv",
+    "adf_test_results_csv": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\adf_test_results.csv",
+    "hpg_close_acf_pacf_csv": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\hpg_close_acf_pacf.csv",
+    "hpg_log_return_acf_pacf_csv": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\hpg_log_return_acf_pacf.csv",
+    "hpg_acf_pacf_png": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\hpg_acf_pacf.png",
+    "hpg_price_and_return_series_png": "D:\\github\\Analytis-Stock-Steel\\experiments\\stationarity\\hpg_price_and_return_series.png"
+  }
+}

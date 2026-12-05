@@ -131,3 +131,46 @@
 2026-12-05 20:09:24 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
 2026-12-05 20:09:24 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
 2026-12-05 20:09:24 | INFO     | src.features.technical_indicators | Saved Phase 2 features (2053 rows, 42 model features) -> D:\github\Analytis-Stock-Steel\data\processed\features.parquet
+2026-12-05 20:09:46 | INFO     | src.features.stationarity | Saved ACF/PACF panel plot -> D:\github\Analytis-Stock-Steel\experiments\stationarity\hpg_acf_pacf.png
+2026-12-05 20:09:47 | INFO     | src.features.stationarity | Saved HPG price & log-return overview plot -> D:\github\Analytis-Stock-Steel\experiments\stationarity\hpg_price_and_return_series.png
+2026-12-05 20:09:47 | INFO     | src.features.stationarity | Stationarity analysis complete -> D:\github\Analytis-Stock-Steel\experiments\stationarity (ADF p-value hpg_close=0.6478, hpg_log_return=0)
+2026-12-05 20:10:34 | INFO     | src.features.splitter | Saved temporal splits & scalers -> D:\github\Analytis-Stock-Steel\data\processed\splits (Train=1436, Val=308, Test=308)
+2026-12-05 20:10:49 | INFO     | src.features.decomposition | Cached WT (L=10, K=3) -> D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-05 20:10:50 | INFO     | src.features.decomposition | Cached VMD (L=10, K=4) -> D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-05 20:10:50 | INFO     | src.features.decomposition | Cached WT (L=20, K=3) -> D:\github\Analytis-Stock-Steel\data\decomposed\wt_L20_887f702bd822.npz
+2026-12-05 20:10:53 | INFO     | src.features.decomposition | Cached VMD (L=20, K=4) -> D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-05 20:10:53 | INFO     | src.features.decomposition | Cached WT (L=60, K=3) -> D:\github\Analytis-Stock-Steel\data\decomposed\wt_L60_6f2c6aec9252.npz
+2026-12-05 20:10:58 | INFO     | src.features.decomposition | Cached VMD (L=60, K=4) -> D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-05 20:10:59 | INFO     | src.features.decomposition | Saved WT vs VMD comparison plot -> D:\github\Analytis-Stock-Steel\experiments\decomposition\wt_vs_vmd_sample_window.png
+2026-12-05 20:10:59 | INFO     | src.features.decomposition | Decomposition benchmark complete -> D:\github\Analytis-Stock-Steel\experiments\decomposition\decomposition_benchmark.csv
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached WT (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L20_887f702bd822.npz
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached WT (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L60_6f2c6aec9252.npz
+2026-12-05 20:11:24 | INFO     | src.features.decomposition | Loaded cached VMD (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-05 20:11:25 | INFO     | src.features.decomposition | Saved WT vs VMD comparison plot -> D:\github\Analytis-Stock-Steel\experiments\decomposition\wt_vs_vmd_sample_window.png
+2026-12-05 20:11:25 | INFO     | src.features.decomposition | Decomposition benchmark complete -> D:\github\Analytis-Stock-Steel\experiments\decomposition\decomposition_benchmark.csv
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | INFO     | src.features.stationarity | Saved ACF/PACF panel plot -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_stationarity_stats_adf_an0\acf_pacf_test.png
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:33 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:33 | INFO     | src.features.splitter | Saved temporal splits & scalers -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_scaler_y_inverse_transfor0 (Train=1436, Val=308, Test=308)
+2026-12-05 20:11:34 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:34 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:34 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-05 20:11:34 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=10, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L10_523f35ac1795.npz
+2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=20, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L20_9e07ce0e4b07.npz
+2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=60, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L60_6c7ba0f76200.npz

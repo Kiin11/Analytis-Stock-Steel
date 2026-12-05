@@ -1,0 +1,40 @@
+{
+  "method": "vmd",
+  "window_size": 60,
+  "n_modes": 4,
+  "config_hash": "21aaef298baa",
+  "method_params": {
+    "k_modes": 4,
+    "alpha": 2000,
+    "tau": 0.0,
+    "dc": 0,
+    "init": 1,
+    "tol": 1e-07
+  },
+  "train_windows": 1377,
+  "val_windows": 308,
+  "test_windows": 308,
+  "total_windows": 1993,
+  "train_shape": [
+    1377,
+    60,
+    4
+  ],
+  "val_shape": [
+    308,
+    60,
+    4
+  ],
+  "test_shape": [
+    308,
+    60,
+    4
+  ],
+  "elapsed_sec": 5.309055899968371,
+  "ms_per_window": 2.6638514299891476,
+  "reconstruction_rmse": 0.01141097745203959,
+  "reconstruction_mae": 0.008067983027663943,
+  "reconstruction_max_abs_err": 0.08531089066534325,
+  "trend_energy_ratio": 0.2799072023428162,
+  "cache_npz": "D:\\github\\Analytis-Stock-Steel\\data\\decomposed\\vmd_L60_21aaef298baa.npz"
+}

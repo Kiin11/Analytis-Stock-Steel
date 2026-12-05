@@ -1,0 +1,37 @@
+{
+  "method": "wt",
+  "window_size": 10,
+  "n_modes": 3,
+  "config_hash": "04d38e2cf7ef",
+  "method_params": {
+    "wavelet": "db4",
+    "level": 2,
+    "mode": "symmetric"
+  },
+  "train_windows": 1427,
+  "val_windows": 308,
+  "test_windows": 308,
+  "total_windows": 2043,
+  "train_shape": [
+    1427,
+    10,
+    3
+  ],
+  "val_shape": [
+    308,
+    10,
+    3
+  ],
+  "test_shape": [
+    308,
+    10,
+    3
+  ],
+  "elapsed_sec": 0.1497256001457572,
+  "ms_per_window": 0.07328712684569613,
+  "reconstruction_rmse": 1.1985389798914556e-16,
+  "reconstruction_mae": 7.982502177871515e-17,
+  "reconstruction_max_abs_err": 6.661338147750939e-16,
+  "trend_energy_ratio": 0.6088142772443231,
+  "cache_npz": "D:\\github\\Analytis-Stock-Steel\\data\\decomposed\\wt_L10_04d38e2cf7ef.npz"
+}
