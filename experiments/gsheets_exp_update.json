@@ -1,0 +1,918 @@
+[
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O2:S2",
+    "data": [
+      [
+        "16,62",
+        "16,62",
+        "0,446",
+        "-21,81",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!U2:W2",
+    "data": [
+      [
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "Buy & Hold Test (2025-03-31..2026-06-29): Ret=16.62%, Sharpe=0.446, MDD=-21.81%"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O3:S3",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E3",
+    "data": [
+      [
+        "N/A"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G3:N3",
+    "data": [
+      [
+        "441,57",
+        "307,33",
+        "1,333",
+        "0,9606",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,3483"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T3:W3",
+    "data": [
+      [
+        "8,29",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "ARIMA(2, 1, 2) | DA_bin=47.1% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O4:S4",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E4",
+    "data": [
+      [
+        "N/A"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G4:N4",
+    "data": [
+      [
+        "441,06",
+        "307,24",
+        "1,332",
+        "0,9607",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,2869"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T4:W4",
+    "data": [
+      [
+        "4,23",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "SARIMA(0, 1, 1)x(0, 0, 1, 5) | DA_bin=43.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O5:S5",
+    "data": [
+      [
+        "18,52",
+        "16,62",
+        "1,144",
+        "-0,25",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E5",
+    "data": [
+      [
+        "20"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G5:N5",
+    "data": [
+      [
+        "6150,60",
+        "5722,50",
+        "23,906",
+        "-6,6492",
+        "36,69",
+        "0,1842",
+        "0,0499",
+        "7,84e-92"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T5:W5",
+    "data": [
+      [
+        "0,06",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "RBF L*=20 | DA_bin=55.5% | BT Ret=18.52%, Sharpe=1.144, MDD=-0.25%, Trades=2"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O6:S6",
+    "data": [
+      [
+        "14,23",
+        "16,62",
+        "0,511",
+        "-16,09",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E6",
+    "data": [
+      [
+        "20"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G6:N6",
+    "data": [
+      [
+        "682,53",
+        "552,14",
+        "2,369",
+        "0,9058",
+        "40,58",
+        "0,3072",
+        "0,1165",
+        "2,43e-14"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T6:W6",
+    "data": [
+      [
+        "0,84",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "RF L*=20 | DA_bin=57.8% | BT Ret=14.23%, Sharpe=0.511, MDD=-16.09%, Trades=20"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O7:S7",
+    "data": [
+      [
+        "5,68",
+        "16,62",
+        "0,145",
+        "-7,12",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E7",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G7:N7",
+    "data": [
+      [
+        "1210,20",
+        "1098,17",
+        "4,634",
+        "0,7039",
+        "36,04",
+        "0,1770",
+        "-0,0319",
+        "2,98e-51"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T7:W7",
+    "data": [
+      [
+        "3,11",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "GBR fallback L*=10 | DA_bin=54.9% | BT Ret=5.68%, Sharpe=0.145, MDD=-7.12%, Trades=2"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O8:S8",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E8",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G8:N8",
+    "data": [
+      [
+        "440,94",
+        "309,47",
+        "1,342",
+        "0,9607",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,2556"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T8:W8",
+    "data": [
+      [
+        "4,47",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "L*=10 | DA_bin=44.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O9:S9",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E9",
+    "data": [
+      [
+        "20"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G9:N9",
+    "data": [
+      [
+        "438,46",
+        "304,60",
+        "1,321",
+        "0,9611",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,0550"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T9:W9",
+    "data": [
+      [
+        "10,78",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "L*=20 | DA_bin=53.2% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O10:S10",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E10",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G10:N10",
+    "data": [
+      [
+        "439,11",
+        "305,75",
+        "1,327",
+        "0,9610",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,0416"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T10:W10",
+    "data": [
+      [
+        "8,82",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "L*=10 | DA_bin=49.0% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O11:S11",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E11",
+    "data": [
+      [
+        "20"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G11:N11",
+    "data": [
+      [
+        "439,91",
+        "302,74",
+        "1,312",
+        "0,9609",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,2647"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T11:W11",
+    "data": [
+      [
+        "8,65",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "L*=20 | DA_bin=56.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O12:S12",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E12",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G12:N12",
+    "data": [
+      [
+        "439,44",
+        "305,19",
+        "1,324",
+        "0,9610",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,1552"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T12:W12",
+    "data": [
+      [
+        "12,02",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "Optuna-tuned WT L=10 | DA_bin=47.4% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O13:S13",
+    "data": [
+      [
+        "33,40",
+        "16,62",
+        "1,048",
+        "-16,09",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E13",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G13:N13",
+    "data": [
+      [
+        "445,45",
+        "308,43",
+        "1,341",
+        "0,9599",
+        "28,57",
+        "0,2150",
+        "-0,0150",
+        "1,0000"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T13:W13",
+    "data": [
+      [
+        "7,38",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "Optuna-tuned VMD L*=10 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O14:S14",
+    "data": [
+      [
+        "33,40",
+        "16,62",
+        "1,048",
+        "-16,09",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E14",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G14:N14",
+    "data": [
+      [
+        "445,45",
+        "308,43",
+        "1,341",
+        "0,9599",
+        "28,57",
+        "0,2150",
+        "-0,0150",
+        "1,0000"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T14:W14",
+    "data": [
+      [
+        "7,55",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "XGBoost OOF/Val Residual beta=0.0 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O15:S15",
+    "data": [
+      [
+        "8,90",
+        "16,62",
+        "0,288",
+        "-15,01",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E15",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G15:N15",
+    "data": [
+      [
+        "455,72",
+        "314,06",
+        "1,359",
+        "0,9580",
+        "29,87",
+        "0,2188",
+        "0,0199",
+        "0,0321"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T15:W15",
+    "data": [
+      [
+        "8,38",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "w/o Attention L=10 | DA_bin=55.5% | BT Ret=8.90%, Sharpe=0.288, MDD=-15.01%, Trades=4"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O16:S16",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E16",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G16:N16",
+    "data": [
+      [
+        "440,22",
+        "305,66",
+        "1,326",
+        "0,9608",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,2128"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T16:W16",
+    "data": [
+      [
+        "6,23",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "w/o Spatial L=10 | DA_bin=44.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O17:S17",
+    "data": [
+      [
+        "22,79",
+        "16,62",
+        "0,626",
+        "-16,46",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E17",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G17:N17",
+    "data": [
+      [
+        "441,02",
+        "310,03",
+        "1,346",
+        "0,9607",
+        "28,25",
+        "0,1519",
+        "0,0457",
+        "0,2596"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T17:W17",
+    "data": [
+      [
+        "6,81",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "w/o Decomp L=10 | DA_bin=44.8% | BT Ret=22.79%, Sharpe=0.626, MDD=-16.46%, Trades=1"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O18:S18",
+    "data": [
+      [
+        "33,40",
+        "16,62",
+        "1,048",
+        "-16,09",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E18",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G18:N18",
+    "data": [
+      [
+        "445,45",
+        "308,43",
+        "1,341",
+        "0,9599",
+        "28,57",
+        "0,2150",
+        "-0,0150",
+        "1,0000"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T18:W18",
+    "data": [
+      [
+        "7,38",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "Optuna-tuned VMD L=10 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!O19:S19",
+    "data": [
+      [
+        "0,00",
+        "16,62",
+        "0,000",
+        "0,00",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E19",
+    "data": [
+      [
+        "60"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G19:N19",
+    "data": [
+      [
+        "440,51",
+        "305,16",
+        "1,323",
+        "0,9608",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,2393"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T19:W19",
+    "data": [
+      [
+        "47,77",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "Optuna-tuned VMD L=60 | DA_bin=50.0% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!E20",
+    "data": [
+      [
+        "10"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!G20:S20",
+    "data": [
+      [
+        "468,66",
+        "357,39",
+        "2,053",
+        "0,9936",
+        "22,09",
+        "0,1310",
+        "-0,0025",
+        "0,0008",
+        "23,10",
+        "-48,50",
+        "1,239",
+        "-1,23",
+        "0.15% mua / 0.25% ban"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ket_Qua_Thi_Nghiem!T20:W20",
+    "data": [
+      [
+        "4,37",
+        "0079ea9",
+        "Hoàn thành (Phase 4)",
+        "OOS Pre-Crisis (<2021-09) | 2021-2022 Ret=23.10% vs B&H=-48.50% | 2022 Crash MDD=-1.23% vs B&H=-68.72%"
+      ]
+    ]
+  }
+]

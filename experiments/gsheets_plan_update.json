@@ -1,0 +1,101 @@
+[
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!L13:M18",
+    "data": [
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!Q13:Q18",
+    "data": [
+      [
+        "Hoan thanh T3.1: ARIMA(2,1,2) RMSE=441.57, SARIMA RMSE=441.06 (experiments/baselines/)"
+      ],
+      [
+        "Hoan thanh T3.2-ML: RF RMSE=682.53 (DA3=40.6%), GBR fallback=968.26, SVR=6150.60"
+      ],
+      [
+        "Hoan thanh T3.2-DL: BiLSTM=438.46, GRU=439.11, 1D-CNN=439.91, LSTM=440.94"
+      ],
+      [
+        "Hoan thanh T3.4-DualBranch: Spatial TCN + VMD/WT BiLSTM + Attention (src/models/proposed/)"
+      ],
+      [
+        "Hoan thanh T3.5-Optuna 30 trials (SQLite + configs/best_hyperparams.yaml): Best Trial #17 Val_RMSE=256.93 (L*=10)"
+      ],
+      [
+        "Hoan thanh T3.6-Ablation (config tu T3.5 + EXP-12 Residual): WT=439.44, VMD=445.45, w/o Attn=455.72"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!L19:M20",
+    "data": [
+      [
+        "Hoàn thành",
+        "100%"
+      ],
+      [
+        "Hoàn thành",
+        "100%"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!Q19:Q20",
+    "data": [
+      [
+        "Hoan thanh T4.1: Du 17 EXP inverse_transform VND (.npy/CSV), DM Test p<0.05 (vs w/o Attn p=0.0321, RF p=2.43e-14, XGB p=1.43e-30, SVR p=7.84e-92)"
+      ],
+      [
+        "Hoan thanh T4.2: Backtest T+2.5 & phi 0.15%/0.25% (stress 0.30%): Proposed_Full_VMD Ret=33.40% (Sharpe=1.048, MDD=-16.09%) vs Buy&Hold Ret=16.62% (Sharpe=0.446, MDD=-21.81%)"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!L21:M21",
+    "data": [
+      [
+        "Hoàn thành",
+        "100%"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Ke_Hoach_Cong_Viec!Q21",
+    "data": [
+      [
+        "Hoan thanh T4.3: Stress Test 2021-2022 (zero leakage) & SHAP/Attention XAI: Ret=23.10% vs B&H=-48.50% (MDD=-1.23% vs B&H_MDD=-72.45%)"
+      ]
+    ]
+  }
+]

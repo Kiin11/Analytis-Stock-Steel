@@ -1,0 +1,2 @@
+entry_date,exit_date,entry_price_vnd,exit_price_vnd,sessions_held,gross_return_pct,net_return_pct,buy_fee_vnd,sell_fee_vnd,closed_by_terminal
+2025-04-03,2025-10-01,18860.0,25260.0,123,33.934252386002115,33.39901762990447,150000.0,334333.3775185576,False

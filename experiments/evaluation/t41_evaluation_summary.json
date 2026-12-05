@@ -1,0 +1,22 @@
+{
+  "n_test_samples": 308,
+  "test_start_date": "2025-03-31",
+  "test_end_date": "2026-06-29",
+  "direction_threshold": 0.005,
+  "vnd_price_verified": true,
+  "n_npy_files_exported": 20,
+  "best_rmse_model": "BiLSTM",
+  "best_rmse_vnd": 438.45626393712047,
+  "proposed_vmd_significantly_better_p05_vs": [
+    "SVR",
+    "RandomForest",
+    "XGBoost",
+    "Ablation_wo_Attention"
+  ],
+  "proposed_wt_significantly_better_p05_vs": [
+    "SVR",
+    "RandomForest",
+    "XGBoost",
+    "Ablation_wo_Attention"
+  ]
+}
