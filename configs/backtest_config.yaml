@@ -1,0 +1,23 @@
+signal:
+  return_threshold: 0.005       # +0.5% to open Long
+  close_threshold: 0.0          # < 0.0% predicted return to Close/Sell
+  strict_close_threshold: -0.005
+
+execution:
+  initial_capital: 100000000.0  # 100,000,000 VND
+  buy_fee_rate: 0.0015          # 0.15% brokerage fee on buy
+  sell_fee_tax_rate: 0.0025     # 0.15% fee + 0.10% personal income tax on sell
+  sensitivity_fee_rates: [0.0015, 0.0025, 0.0030]
+  settlement_cycle_sessions: 3  # T+2.5: minimum 3 trading sessions before selling
+
+evaluation:
+  trading_days_per_year: 250
+  risk_free_rate_annual: 0.035  # 3.5% annual Vietnam risk-free rate
+  benchmark_ticker: "HPG"
+  crisis_periods:
+    steel_peak_2021:
+      start: "2021-09-01"
+      end: "2021-12-31"
+    steel_crash_2022:
+      start: "2022-01-01"
+      end: "2022-12-31"
