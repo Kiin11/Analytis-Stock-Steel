@@ -24,3 +24,6 @@
 2026-12-05 19:54:39 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
 2026-12-05 19:54:39 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
 2026-12-05 19:54:39 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
+2026-12-05 19:58:00 | INFO     | src.utils.db | PostgreSQL database 'hpg_thesis_dw' already exists.
+2026-12-05 19:58:01 | INFO     | src.utils.db | Executed SQL file successfully: D:\github\Analytis-Stock-Steel\sql\01_init_schema.sql
+2026-12-05 19:58:01 | INFO     | __main__ | Task T1.1 completed: initialized PostgreSQL schema from sql/01_init_schema.sql.
