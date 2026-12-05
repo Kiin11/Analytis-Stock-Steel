@@ -10,6 +10,7 @@ Factors collected (matching ``global_macro_daily.factor_code``):
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from io import StringIO
@@ -23,6 +24,7 @@ import yfinance as yf
 from src.etl.fetch_vn_equities import DEFAULT_HEADERS, retry_with_backoff
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -401,8 +403,20 @@ def fetch_macro_factor(
     raise RuntimeError(f"All providers failed for macro factor {code}") from last_exc
 
 
-def fetch_all_global_macro(features_config_path: str = "features_config.yaml") -> dict[str, Path]:
-    """Fetch all configured macro/commodity factors and save CSVs under ``data/raw/``."""
+def fetch_all_global_macro(
+    features_config_path: str = "features_config.yaml",
+    factors: list[str] | None = None,
+) -> dict[str, Path]:
+    """Fetch configured macro/commodity factors and save CSVs under ``data/raw/``.
+
+    Args:
+        features_config_path: Path or filename of features YAML config.
+        factors: Optional subset of macro factor codes (e.g. ``["IRON_ORE", "DXY"]``).
+            Defaults to all factors configured in ``features_config.yaml``.
+
+    Returns:
+        Mapping from factor code to output CSV path.
+    """
     cfg = load_yaml_config(features_config_path)
     uni = cfg["data_universe"]
     raw_dir = resolve_project_path(uni.get("raw_dir", "data/raw"))
@@ -410,23 +424,60 @@ def fetch_all_global_macro(features_config_path: str = "features_config.yaml") -
 
     start_date = str(uni.get("macro_pre_buffer_start", "2017-12-15"))
     end_date = str(uni.get("end_date", "2026-06-30"))
-    factors = [str(f).strip().upper() for f in uni["macro_factors"]]
+    configured_factors = [str(f).strip().upper() for f in uni["macro_factors"]]
+    target_factors = (
+        [str(f).strip().upper() for f in factors] if factors is not None else configured_factors
+    )
+
+    meta_path = raw_dir / "macro_sources_metadata.json"
+    metadata: dict[str, dict[str, Any]] = {}
+    if factors is not None and meta_path.exists():
+        metadata = json.loads(meta_path.read_text(encoding="utf-8"))
 
     output_paths: dict[str, Path] = {}
-    metadata: dict[str, dict[str, Any]] = {}
 
-    for factor_code in factors:
+    for factor_code in target_factors:
         df, meta = fetch_macro_factor(factor_code, start_date=start_date, end_date=end_date)
         out_csv = raw_dir / f"macro_{factor_code}.csv"
         df.to_csv(out_csv, index=False)
         output_paths[factor_code] = out_csv
         metadata[factor_code] = meta
 
-    meta_path = raw_dir / "macro_sources_metadata.json"
     meta_path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")
     logger.info("Saved macro metadata -> %s", meta_path)
     return output_paths
 
 
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 1 Task T1.3 global macro & commodities fetcher."""
+    parser = argparse.ArgumentParser(
+        description=(
+            "Run Phase 1 Task T1.3: fetch global macro & steel commodities "
+            "(IRON_ORE, COKING_COAL, HRC_STEEL, USDVND, DXY)."
+        )
+    )
+    parser.add_argument(
+        "--config",
+        type=str,
+        default="features_config.yaml",
+        help="YAML config filename under configs/ or path (default: features_config.yaml).",
+    )
+    parser.add_argument(
+        "--factor",
+        type=str,
+        nargs="+",
+        default=None,
+        help="Optional factor code(s) to fetch (e.g. --factor IRON_ORE or --factor USDVND DXY).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T1.3 global macro & commodities fetcher."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+    fetch_all_global_macro(features_config_path=args.config, factors=args.factor)
+
+
 if __name__ == "__main__":
-    fetch_all_global_macro()
+    main()

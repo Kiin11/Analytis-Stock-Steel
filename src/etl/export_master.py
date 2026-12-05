@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from typing import Any
 
@@ -11,6 +12,7 @@ from sqlalchemy import text
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.db import execute_sql_file, get_engine
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -122,6 +124,46 @@ def export_master_dataset(db_config_path: str = "db_config.yaml") -> dict[str, A
     return audit_summary
 
 
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 1 Task T1.5 master view deployment & export."""
+    parser = argparse.ArgumentParser(
+        description=(
+            "Run Phase 1 Task T1.5: deploy PostgreSQL Master View (LOCF) "
+            "and export master_dataset.parquet + audit JSON."
+        )
+    )
+    parser.add_argument(
+        "--db-config",
+        type=str,
+        default="db_config.yaml",
+        help="Database YAML config filename under configs/ or path (default: db_config.yaml).",
+    )
+    parser.add_argument(
+        "--task",
+        type=str,
+        choices=["all", "deploy_views", "export"],
+        default="all",
+        help="Subtask to run: 'all', 'deploy_views', or 'export' (default: all).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T1.5 master view deployment and Parquet export."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+
+    if args.task in ("all", "deploy_views"):
+        deploy_master_views(db_config_path=args.db_config)
+    if args.task in ("all", "export"):
+        audit = export_master_dataset(db_config_path=args.db_config)
+        logger.info(
+            "Task T1.5 export completed: %d master rows (%s -> %s).",
+            audit["master_rows"],
+            audit["first_date"],
+            audit["last_date"],
+        )
+
+
 if __name__ == "__main__":
-    deploy_master_views()
-    export_master_dataset()
+    main()

@@ -8,6 +8,7 @@ Ensures strict schema alignment with ``market_equity_daily``:
 
 from __future__ import annotations
 
+import argparse
 import json
 import time
 from collections.abc import Callable
@@ -20,6 +21,7 @@ import requests
 
 from src.utils.config import load_yaml_config, resolve_project_path
 from src.utils.logger import get_logger
+from src.utils.seed import GLOBAL_SEED, set_global_seed
 
 logger = get_logger(__name__)
 
@@ -353,11 +355,16 @@ def fetch_yfinance_equity(
     return result
 
 
-def fetch_all_vn_equities(features_config_path: str = "features_config.yaml") -> dict[str, Path]:
+def fetch_all_vn_equities(
+    features_config_path: str = "features_config.yaml",
+    tickers: list[str] | None = None,
+) -> dict[str, Path]:
     """Fetch/load HPG, HSG, NKG, and VNINDEX and save standardized CSVs under ``data/raw/``.
 
     Args:
         features_config_path: Path or filename of features YAML config.
+        tickers: Optional subset of equity tickers to fetch (e.g. ``["HPG", "HSG"]``).
+            Defaults to all tickers configured in ``features_config.yaml``.
 
     Returns:
         Mapping from ticker symbol to output CSV path.
@@ -370,12 +377,19 @@ def fetch_all_vn_equities(features_config_path: str = "features_config.yaml") ->
 
     start_date = str(uni.get("macro_pre_buffer_start", "2017-12-15"))
     end_date = str(uni.get("end_date", "2026-06-30"))
-    tickers = [str(t).strip().upper() for t in uni["equity_tickers"]]
+    configured_tickers = [str(t).strip().upper() for t in uni["equity_tickers"]]
+    target_tickers = (
+        [str(t).strip().upper() for t in tickers] if tickers is not None else configured_tickers
+    )
+
+    meta_path = raw_dir / "equities_sources_metadata.json"
+    metadata: dict[str, dict[str, Any]] = {}
+    if tickers is not None and meta_path.exists():
+        metadata = json.loads(meta_path.read_text(encoding="utf-8"))
 
     output_paths: dict[str, Path] = {}
-    metadata: dict[str, dict[str, Any]] = {}
 
-    for ticker in tickers:
+    for ticker in target_tickers:
         if ticker == "HPG":
             df = load_cafef_excel_dir(import_dir, ticker="HPG")
         elif ticker in ("HSG", "NKG"):
@@ -407,11 +421,38 @@ def fetch_all_vn_equities(features_config_path: str = "features_config.yaml") ->
         }
         logger.info("Saved %s (%d rows) -> %s", ticker, len(df), out_csv)
 
-    meta_path = raw_dir / "equities_sources_metadata.json"
     meta_path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")
     logger.info("Saved equity metadata -> %s", meta_path)
     return output_paths
 
 
+def build_arg_parser() -> argparse.ArgumentParser:
+    """Build CLI argument parser for Phase 1 Task T1.2 Vietnamese equities fetcher."""
+    parser = argparse.ArgumentParser(
+        description="Run Phase 1 Task T1.2: fetch Vietnamese equities (HPG, HSG, NKG, VNINDEX)."
+    )
+    parser.add_argument(
+        "--config",
+        type=str,
+        default="features_config.yaml",
+        help="YAML config filename under configs/ or path (default: features_config.yaml).",
+    )
+    parser.add_argument(
+        "--ticker",
+        type=str,
+        nargs="+",
+        default=None,
+        help="Optional ticker(s) to fetch (e.g. --ticker HPG or --ticker HSG NKG).",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> None:
+    """CLI entrypoint for Task T1.2 Vietnamese equities fetcher."""
+    args = build_arg_parser().parse_args(argv)
+    set_global_seed(GLOBAL_SEED)
+    fetch_all_vn_equities(features_config_path=args.config, tickers=args.ticker)
+
+
 if __name__ == "__main__":
-    fetch_all_vn_equities()
+    main()
