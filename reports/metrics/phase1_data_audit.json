@@ -1,0 +1,118 @@
+{
+  "master_rows": 2112,
+  "hpg_rows": 2112,
+  "complete_rows": 2111,
+  "first_date": "2018-01-02",
+  "last_date": "2026-06-30",
+  "dxy_lag_days": {
+    "min": 1,
+    "max": 4,
+    "median": 1.0
+  },
+  "iron_ore_lag_days": {
+    "min": 0,
+    "max": 3
+  },
+  "hrc_steel_lag_days": {
+    "min": 0,
+    "max": 3
+  },
+  "null_counts_required": {
+    "hpg_open": 0,
+    "hpg_high": 0,
+    "hpg_low": 0,
+    "hpg_close": 0,
+    "hsg_close": 0,
+    "nkg_close": 0,
+    "vnindex_close": 0,
+    "iron_ore_price": 0,
+    "coking_coal_price": 0,
+    "hrc_steel_price": 0,
+    "usdvnd_rate": 0,
+    "dxy_index_lag1": 0
+  },
+  "parquet_path": "D:\\github\\Analytis-Stock-Steel\\data\\processed\\master_dataset.parquet",
+  "asset_audit": [
+    {
+      "asset_group": "EQUITY",
+      "asset_code": "HPG",
+      "total_rows": 2112,
+      "first_date": "2018-01-02",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "EQUITY",
+      "asset_code": "HSG",
+      "total_rows": 2127,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "EQUITY",
+      "asset_code": "NKG",
+      "total_rows": 2127,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "EQUITY",
+      "asset_code": "VNINDEX",
+      "total_rows": 2127,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "MACRO",
+      "asset_code": "COKING_COAL",
+      "total_rows": 2068,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "MACRO",
+      "asset_code": "DXY",
+      "total_rows": 2146,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "MACRO",
+      "asset_code": "HRC_STEEL",
+      "total_rows": 2144,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "MACRO",
+      "asset_code": "IRON_ORE",
+      "total_rows": 2145,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    },
+    {
+      "asset_group": "MACRO",
+      "asset_code": "USDVND",
+      "total_rows": 2222,
+      "first_date": "2017-12-15",
+      "last_date": "2026-06-30",
+      "null_ohlc_rows": 0,
+      "zero_or_null_vol_rows": 0
+    }
+  ]
+}

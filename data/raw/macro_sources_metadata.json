@@ -1,0 +1,62 @@
+{
+  "IRON_ORE": {
+    "factor_code": "IRON_ORE",
+    "provider": "yfinance",
+    "source_tag": "yfinance:TIO=F",
+    "description": "SGX/CME TSI Iron Ore 62% Fe CFR China Futures",
+    "currency_unit": "USD/ton",
+    "rows": 2145,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "min_price": 62.67,
+    "max_price": 219.77
+  },
+  "COKING_COAL": {
+    "factor_code": "COKING_COAL",
+    "provider": "sina",
+    "source_tag": "sina_futures:JM0",
+    "description": "DCE Metallurgical Coking Coal Continuous Futures",
+    "currency_unit": "CNY/ton",
+    "rows": 2068,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "min_price": 719.0,
+    "max_price": 3847.0
+  },
+  "HRC_STEEL": {
+    "factor_code": "HRC_STEEL",
+    "provider": "yfinance",
+    "source_tag": "yfinance:HRC=F",
+    "description": "CME US Midwest Hot-Rolled Coil Steel Futures",
+    "currency_unit": "USD/short ton",
+    "rows": 2144,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "min_price": 447.0,
+    "max_price": 1945.0
+  },
+  "USDVND": {
+    "factor_code": "USDVND",
+    "provider": "yfinance",
+    "source_tag": "yfinance:VND=X",
+    "description": "USD/VND Exchange Rate Spot",
+    "currency_unit": "VND/USD",
+    "rows": 2222,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "min_price": 22202.0,
+    "max_price": 26425.0
+  },
+  "DXY": {
+    "factor_code": "DXY",
+    "provider": "yfinance",
+    "source_tag": "yfinance:DX-Y.NYB",
+    "description": "ICE US Dollar Index (DXY)",
+    "currency_unit": "Index",
+    "rows": 2146,
+    "first_date": "2017-12-15",
+    "last_date": "2026-06-30",
+    "min_price": 88.59,
+    "max_price": 114.11
+  }
+}

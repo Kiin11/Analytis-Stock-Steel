@@ -45,3 +45,53 @@
 2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for VNINDEX from VNDIRECT (2017-12-15 -> 2026-06-30).
 2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Saved VNINDEX (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_VNINDEX.csv
 2026-12-05 19:59:17 | INFO     | src.etl.fetch_vn_equities | Saved equity metadata -> D:\github\Analytis-Stock-Steel\data\raw\equities_sources_metadata.json
+2026-12-05 20:04:08 | INFO     | src.etl.fetch_global_macro | Fetched IRON_ORE via yfinance:TIO=F (2145 rows, 2017-12-15 -> 2026-06-30).
+2026-12-05 20:04:10 | INFO     | src.etl.fetch_global_macro | Fetched COKING_COAL via sina_futures:JM0 (2068 rows, 2017-12-15 -> 2026-06-30).
+2026-12-05 20:04:11 | INFO     | src.etl.fetch_global_macro | Fetched HRC_STEEL via yfinance:HRC=F (2144 rows, 2017-12-15 -> 2026-06-30).
+2026-12-05 20:04:11 | INFO     | src.etl.fetch_global_macro | Fetched USDVND via yfinance:VND=X (2222 rows, 2017-12-15 -> 2026-06-30).
+2026-12-05 20:04:12 | INFO     | src.etl.fetch_global_macro | Fetched DXY via yfinance:DX-Y.NYB (2146 rows, 2017-12-15 -> 2026-06-30).
+2026-12-05 20:04:12 | INFO     | src.etl.fetch_global_macro | Saved macro metadata -> D:\github\Analytis-Stock-Steel\data\raw\macro_sources_metadata.json
+2026-12-05 20:04:33 | INFO     | src.utils.db | Upserted 2112 equity rows into market_equity_daily.
+2026-12-05 20:04:34 | INFO     | src.utils.db | Upserted 2127 equity rows into market_equity_daily.
+2026-12-05 20:04:34 | INFO     | src.utils.db | Upserted 2127 equity rows into market_equity_daily.
+2026-12-05 20:04:35 | INFO     | src.utils.db | Upserted 2127 equity rows into market_equity_daily.
+2026-12-05 20:04:35 | INFO     | src.utils.db | Upserted 2068 macro rows into global_macro_daily.
+2026-12-05 20:04:36 | INFO     | src.utils.db | Upserted 2146 macro rows into global_macro_daily.
+2026-12-05 20:04:36 | INFO     | src.utils.db | Upserted 2144 macro rows into global_macro_daily.
+2026-12-05 20:04:37 | INFO     | src.utils.db | Upserted 2145 macro rows into global_macro_daily.
+2026-12-05 20:04:37 | INFO     | src.utils.db | Upserted 2222 macro rows into global_macro_daily.
+2026-12-05 20:04:38 | INFO     | src.etl.load_postgres | PostgreSQL load complete. DB counts: {'equities': {'HPG': 2112, 'HSG': 2127, 'NKG': 2127, 'VNINDEX': 2127}, 'macro': {'COKING_COAL': 2068, 'DXY': 2146, 'HRC_STEEL': 2144, 'IRON_ORE': 2145, 'USDVND': 2222}}
+2026-12-05 20:05:34 | INFO     | src.utils.db | Executed SQL file successfully: D:\github\Analytis-Stock-Steel\sql\02_create_master_view.sql
+2026-12-05 20:05:35 | INFO     | src.etl.export_master | Exported master dataset (2112 rows) -> D:\github\Analytis-Stock-Steel\data\processed\master_dataset.parquet
+2026-12-05 20:05:35 | INFO     | src.etl.export_master | Saved Phase 1 data audit -> D:\github\Analytis-Stock-Steel\reports\metrics\phase1_data_audit.json
+2026-12-05 20:05:35 | INFO     | src.etl.export_master | Task T1.5 export completed: 2112 master rows (2018-01-02 -> 2026-06-30).
+2026-12-05 20:05:57 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2018.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2019.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2020.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2021.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2022.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2023.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2024.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2018.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2019.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2020.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2021.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2022.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2023.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2024.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2018.xlsx
+2026-12-05 20:05:58 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2019.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2020.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2021.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2022.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2023.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2024.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
+2026-12-05 20:05:59 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
