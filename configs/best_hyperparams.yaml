@@ -1,0 +1,74 @@
+optuna_study_name: hpg_dual_branch_vmd_t35
+n_trials: 30
+best_trial_number: 17
+best_val_rmse_vnd: 256.9287
+elapsed_sec: 4570.98
+best_params:
+  window_size: 10
+  learning_rate: 0.004703957147121416
+  spatial_cnn_filters: 96
+  temporal_lstm_hidden: 64
+  dropout: 0.21698456001839778
+  batch_size: 64
+proposed_dual_branch:
+  use_spatial: true
+  use_decomp: true
+  use_attention: true
+  use_anchor_skip: true
+  decomp_methods:
+  - wt
+  - vmd
+  default_decomp_method: vmd
+  lookback_windows:
+  - 10
+  - 20
+  - 60
+  default_lookback: 10
+  spatial_cnn_filters: 96
+  spatial_kernel_size: 3
+  spatial_dilation_rates:
+  - 1
+  - 2
+  temporal_lstm_hidden: 64
+  temporal_lstm_layers: 2
+  include_decomp_velocity: true
+  attention_dim: 64
+  prediction_hidden_dim: 64
+  dropout: 0.217
+  learning_rate: 0.004704
+  weight_decay: 0.0001
+  batch_size: 64
+  max_epochs: 45
+  early_stopping_patience: 8
+  grad_clip_norm: 1.0
+  loss_type: huber
+  huber_delta: 0.02
+  direction_loss_weight: 0.05
+  output_dir: experiments/proposed
+  figure_dpi: 300
+  ablation_variants:
+  - name: Proposed_Full_VMD
+    decomp_method: vmd
+    use_spatial: true
+    use_decomp: true
+    use_attention: true
+  - name: Proposed_Full_WT
+    decomp_method: wt
+    use_spatial: true
+    use_decomp: true
+    use_attention: true
+  - name: Ablation_wo_Attention
+    decomp_method: vmd
+    use_spatial: true
+    use_decomp: true
+    use_attention: false
+  - name: Ablation_wo_Spatial
+    decomp_method: vmd
+    use_spatial: false
+    use_decomp: true
+    use_attention: true
+  - name: Ablation_wo_Decomposition
+    decomp_method: none
+    use_spatial: true
+    use_decomp: false
+    use_attention: true
