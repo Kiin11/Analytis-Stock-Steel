@@ -174,3 +174,30 @@
 2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=10, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L10_523f35ac1795.npz
 2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=20, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L20_9e07ce0e4b07.npz
 2026-12-05 20:11:34 | INFO     | src.features.decomposition | Cached WT (L=60, K=3) -> C:\Users\ghost\AppData\Local\Temp\pytest-of-ghost\pytest-17\test_decomposition_cache_round0\wt_L60_6c7ba0f76200.npz
+2026-12-05 20:13:21 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-05 20:13:22 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-05 20:13:24 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-05 20:13:47 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-05 20:14:29 | WARNING  | src.models.baselines.ml_models | xgboost package is not installed; falling back to sklearn.ensemble.GradientBoostingRegressor for the XGBoost baseline slot.
+2026-12-05 22:37:05 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-05 22:37:06 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-05 22:37:08 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-05 22:37:29 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-05 22:37:29 | WARNING  | src.models.baselines.ml_models | xgboost package is not installed; falling back to sklearn.ensemble.GradientBoostingRegressor for the XGBoost baseline slot.
+2026-12-05 22:37:38 | WARNING  | src.models.baselines.ml_models | xgboost package is not installed; falling back to sklearn.ensemble.GradientBoostingRegressor for the XGBoost baseline slot.
+2026-12-05 22:37:46 | WARNING  | src.models.baselines.ml_models | xgboost package is not installed; falling back to sklearn.ensemble.GradientBoostingRegressor for the XGBoost baseline slot.
+2026-12-05 22:37:54 | INFO     | src.models.baselines.ml_models | Selected best look-back for SVR         : L*=20 | Val_RMSE=2109.12 VND | Test_RMSE=6150.60 VND
+2026-12-05 22:41:40 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-05 22:41:41 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-05 22:41:42 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-05 22:42:04 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-05 22:42:15 | INFO     | src.models.baselines.ml_models | Selected best look-back for SVR         : L*=20 | Val_RMSE=2109.12 VND | Test_RMSE=6150.60 VND
+2026-12-05 22:42:24 | INFO     | src.models.baselines.ml_models | Selected best look-back for RandomForest: L*=20 | Val_RMSE=646.82 VND | Test_RMSE=682.53 VND
+2026-12-05 22:42:24 | INFO     | src.models.baselines.ml_models | Selected best look-back for XGBoost     : L*=10 | Val_RMSE=642.85 VND | Test_RMSE=1210.20 VND
+2026-12-05 22:42:25 | INFO     | __main__ | Phase 3 Task T3.1 complete -> D:\github\Analytis-Stock-Steel\experiments\baselines
+2026-12-05 22:42:25 | INFO     | __main__ | Naive_RW     | RMSE= 440.33 | MAE= 305.00 | MAPE=1.323% | R2=0.9608 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.5046
+2026-12-05 22:42:25 | INFO     | __main__ | SARIMA       | RMSE= 441.06 | MAE= 307.24 | MAPE=1.332% | R2=0.9607 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.7662
+2026-12-05 22:42:25 | INFO     | __main__ | ARIMA        | RMSE= 441.57 | MAE= 307.33 | MAPE=1.333% | R2=0.9606 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=1.0000
+2026-12-05 22:42:25 | INFO     | __main__ | RandomForest | RMSE= 682.53 | MAE= 552.14 | MAPE=2.369% | R2=0.9058 | DA3=0.406 | F1=0.307 | MCC=0.117 | DM_p(vs ARIMA)=0.0000
+2026-12-05 22:42:25 | INFO     | __main__ | XGBoost      | RMSE=1210.20 | MAE=1098.17 | MAPE=4.634% | R2=0.7039 | DA3=0.360 | F1=0.177 | MCC=-0.032 | DM_p(vs ARIMA)=0.0000
+2026-12-05 22:42:25 | INFO     | __main__ | SVR          | RMSE=6150.60 | MAE=5722.50 | MAPE=23.906% | R2=-6.6492 | DA3=0.367 | F1=0.184 | MCC=0.050 | DM_p(vs ARIMA)=0.0000
