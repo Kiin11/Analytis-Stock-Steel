@@ -2,7 +2,7 @@ optuna_study_name: hpg_dual_branch_vmd_t35
 n_trials: 30
 best_trial_number: 17
 best_val_rmse_vnd: 256.9287
-elapsed_sec: 4570.98
+elapsed_sec: 442.63
 best_params:
   window_size: 10
   learning_rate: 0.004703957147121416
