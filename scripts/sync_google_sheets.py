@@ -209,10 +209,10 @@ def main() -> None:
         (
             "EXP-16",
             18,
-            "10",
-            sens_metrics.loc["Sensitivity_VMD_L10"].to_dict(),
-            t33_preds["pred_Sensitivity_VMD_L10"].to_numpy(dtype=np.float64),
-            f"Optuna-tuned VMD L=10 | DA_bin={sens_metrics.loc['Sensitivity_VMD_L10', 'da_binary']*100:.1f}%",
+            "20",
+            sens_metrics.loc["Sensitivity_VMD_L20"].to_dict(),
+            t33_preds["pred_Sensitivity_VMD_L20"].to_numpy(dtype=np.float64),
+            f"Optuna-tuned VMD L=20 | DA_bin={sens_metrics.loc['Sensitivity_VMD_L20', 'da_binary']*100:.1f}%",
         ),
         (
             "EXP-17",

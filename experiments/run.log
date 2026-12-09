@@ -301,3 +301,39 @@
 2026-12-05 23:07:20 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
 2026-12-05 23:07:20 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
 2026-12-05 23:07:21 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.5 | Val_RMSE=333.97 -> Test_RMSE=446.77 | DA_bin=0.497
+2026-12-09 21:35:53 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:36:36 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:37:51 | INFO     | __main__ | Skipping Optuna search; loading existing C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\configs\best_hyperparams.yaml
+2026-12-09 21:37:51 | INFO     | __main__ | Running Task T3.6 Ablation Study using T3.5 best config (L*=10)...
+2026-12-09 21:37:51 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-09 21:38:08 | INFO     | src.models.proposed.dual_branch_net | Grid WT   | L=10 | Epoch= 5 | Val_RMSE= 259.08 | Test_RMSE= 439.44 | DA_bin=0.474 | 15.35s
+2026-12-09 21:38:08 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:38:18 | INFO     | src.models.proposed.dual_branch_net | Grid VMD  | L=10 | Epoch= 3 | Val_RMSE= 257.40 | Test_RMSE= 445.45 | DA_bin=0.549 | 10.23s
+2026-12-09 21:38:18 | INFO     | src.models.proposed.dual_branch_net | Selected optimal Proposed configuration on Validation: VMD (L*=10, Val_RMSE=257.40 VND)
+2026-12-09 21:38:18 | INFO     | src.models.proposed.dual_branch_net | Proposed_Full_VMD          | Val_RMSE= 257.40 | Test_RMSE= 445.45 | DA3=0.286 | DA_bin=0.549 | MCC=-0.015
+2026-12-09 21:38:18 | INFO     | src.models.proposed.dual_branch_net | Proposed_Full_WT           | Val_RMSE= 259.08 | Test_RMSE= 439.44 | DA3=0.279 | DA_bin=0.474 | MCC=0.000
+2026-12-09 21:38:18 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:38:36 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Attention      | Val_RMSE= 267.48 | Test_RMSE= 455.72 | DA3=0.299 | DA_bin=0.555 | MCC=0.020
+2026-12-09 21:38:36 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:38:47 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Spatial        | Val_RMSE= 259.59 | Test_RMSE= 440.22 | DA3=0.279 | DA_bin=0.448 | MCC=0.000
+2026-12-09 21:39:00 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Decomposition  | Val_RMSE= 261.61 | Test_RMSE= 441.02 | DA3=0.282 | DA_bin=0.448 | MCC=0.046
+2026-12-09 21:39:00 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.2 | Val_RMSE=257.30 -> Test_RMSE=444.62 | DA_bin=0.549
+2026-12-09 21:39:00 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-09 21:40:12 | INFO     | src.features.decomposition | Loaded cached VMD (L=60) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-09 21:41:43 | INFO     | __main__ | Phase 3 Tasks T3.5 & T3.6 complete -> C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\experiments\proposed
+2026-12-09 21:41:43 | INFO     | __main__ | Proposed_Full_WT           | RMSE= 439.44 | MAE= 305.19 | MAPE=1.324% | R2=0.9610 | DA3=0.279 | DA_bin=0.474 | MCC=0.000 | DM_p(vs BiLSTM)=0.5625
+2026-12-09 21:41:43 | INFO     | __main__ | Ablation_wo_Spatial        | RMSE= 440.22 | MAE= 305.66 | MAPE=1.326% | R2=0.9608 | DA3=0.279 | DA_bin=0.448 | MCC=0.000 | DM_p(vs BiLSTM)=0.2488
+2026-12-09 21:41:43 | INFO     | __main__ | Ablation_wo_Decomposition  | RMSE= 441.02 | MAE= 310.03 | MAPE=1.346% | R2=0.9607 | DA3=0.282 | DA_bin=0.448 | MCC=0.046 | DM_p(vs BiLSTM)=0.3225
+2026-12-09 21:41:43 | INFO     | __main__ | Proposed_VMD_Residual      | RMSE= 444.62 | MAE= 307.23 | MAPE=1.335% | R2=0.9600 | DA3=0.286 | DA_bin=0.549 | MCC=-0.012 | DM_p(vs BiLSTM)=0.0872
+2026-12-09 21:41:43 | INFO     | __main__ | Proposed_Full_VMD          | RMSE= 445.45 | MAE= 308.43 | MAPE=1.341% | R2=0.9599 | DA3=0.286 | DA_bin=0.549 | MCC=-0.015 | DM_p(vs BiLSTM)=0.0550
+2026-12-09 21:41:43 | INFO     | __main__ | Ablation_wo_Attention      | RMSE= 455.72 | MAE= 314.06 | MAPE=1.359% | R2=0.9580 | DA3=0.299 | DA_bin=0.555 | MCC=0.020 | DM_p(vs BiLSTM)=0.0116
+2026-12-09 21:42:07 | INFO     | __main__ | Task T4.1 complete: 18 models evaluated in VND, DM p<0.05 (VMD better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention']; WT better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention'])
+2026-12-09 21:42:10 | INFO     | __main__ | Task T4.2 complete | Buy&Hold Ret=16.62% MDD=-21.81% Sharpe=0.446 | Proposed_VMD Ret=33.40% MDD=-16.09% Sharpe=1.048 Trades=2 T25_blocked=0
+2026-12-09 21:42:12 | INFO     | __main__ | Generated google_sheet_experiment_log.csv and batch JSON payloads (6 plan ops, 73 exp ops).
+2026-12-09 21:42:35 | INFO     | src.features.decomposition | Loaded cached WT (L=20) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L20_887f702bd822.npz
+2026-12-09 21:42:35 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-09 21:42:35 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-09 21:42:38 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-09 21:42:38 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-09 21:42:39 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-09 21:42:40 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.5 | Val_RMSE=331.42 -> Test_RMSE=448.90 | DA_bin=0.545
