@@ -43,7 +43,7 @@ def _plot_equity_and_drawdown(
         ("Proposed_Full_VMD", "Proposed Full VMD (L=10)", "#d62728", "-", 2.0),
         ("Ablation_wo_Attention", "Ablation w/o Attention", "#9467bd", "--", 1.3),
         ("RandomForest", "Random Forest (L=20)", "#ff7f0e", "-.", 1.3),
-        ("XGBoost", "XGBoost (L=20)", "#2ca02c", ":", 1.3),
+        ("XGBoost", "XGBoost (XGBRegressor, L=10)", "#2ca02c", ":", 1.3),
         ("BiLSTM", "BiLSTM (L=20)", "#1f77b4", "--", 1.2),
     ]
 

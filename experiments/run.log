@@ -337,3 +337,22 @@
 2026-12-09 21:42:38 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\wt_L10_04d38e2cf7ef.npz
 2026-12-09 21:42:39 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\data\decomposed\vmd_L10_5d5b310b3cac.npz
 2026-12-09 21:42:40 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.5 | Val_RMSE=331.42 -> Test_RMSE=448.90 | DA_bin=0.545
+2026-12-09 22:11:15 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-09 22:11:16 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-09 22:11:19 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-09 22:11:53 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-09 22:12:04 | INFO     | src.models.baselines.ml_models | Selected best look-back for SVR         : L*=20 | Val_RMSE=2109.12 VND | Test_RMSE=6150.60 VND
+2026-12-09 22:12:21 | INFO     | src.models.baselines.ml_models | Selected best look-back for RandomForest: L*=20 | Val_RMSE=646.82 VND | Test_RMSE=682.53 VND
+2026-12-09 22:12:21 | INFO     | src.models.baselines.ml_models | Selected best look-back for XGBoost     : L*=10 | Val_RMSE=642.85 VND | Test_RMSE=1210.20 VND
+2026-12-09 22:12:23 | INFO     | __main__ | Phase 3 Task T3.1 complete -> C:\Users\ghost\.gemini\antigravity\worktrees\Analytis-Stock-Steel\chinh_sua_de_an\experiments\baselines
+2026-12-09 22:12:23 | INFO     | __main__ | Naive_RW     | RMSE= 440.33 | MAE= 305.00 | MAPE=1.323% | R2=0.9608 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.5046
+2026-12-09 22:12:23 | INFO     | __main__ | SARIMA       | RMSE= 441.06 | MAE= 307.24 | MAPE=1.332% | R2=0.9607 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.7662
+2026-12-09 22:12:23 | INFO     | __main__ | ARIMA        | RMSE= 441.57 | MAE= 307.33 | MAPE=1.333% | R2=0.9606 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=1.0000
+2026-12-09 22:12:23 | INFO     | __main__ | RandomForest | RMSE= 682.53 | MAE= 552.14 | MAPE=2.369% | R2=0.9058 | DA3=0.406 | F1=0.307 | MCC=0.117 | DM_p(vs ARIMA)=0.0000
+2026-12-09 22:12:23 | INFO     | __main__ | XGBoost      | RMSE=1210.20 | MAE=1098.17 | MAPE=4.634% | R2=0.7039 | DA3=0.360 | F1=0.177 | MCC=-0.032 | DM_p(vs ARIMA)=0.0000
+2026-12-09 22:12:23 | INFO     | __main__ | SVR          | RMSE=6150.60 | MAE=5722.50 | MAPE=23.906% | R2=-6.6492 | DA3=0.367 | F1=0.184 | MCC=0.050 | DM_p(vs ARIMA)=0.0000
+2026-12-09 22:12:29 | INFO     | __main__ | Task T4.1 complete: 18 models evaluated in VND, DM p<0.05 (VMD better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention']; WT better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention'])
+2026-12-09 22:12:32 | INFO     | __main__ | Task T4.2 complete | Buy&Hold Ret=16.62% MDD=-21.81% Sharpe=0.446 | Proposed_VMD Ret=33.40% MDD=-16.09% Sharpe=1.048 Trades=2 T25_blocked=0
+2026-12-09 22:12:33 | INFO     | __main__ | Generated google_sheet_experiment_log.csv and batch JSON payloads (6 plan ops, 73 exp ops).
+2026-12-09 22:12:36 | INFO     | src.models.baselines.statistical | Selected ARIMA(1, 1, 1) on Train (AIC=920.83, BIC=930.20)
+2026-12-09 22:12:37 | INFO     | src.models.baselines.statistical | Selected SARIMA(1, 1, 0)x(1, 0, 0, 5) on Train (AIC=869.24, BIC=878.40)

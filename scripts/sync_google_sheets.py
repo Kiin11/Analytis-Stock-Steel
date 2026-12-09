@@ -124,7 +124,7 @@ def main() -> None:
             str(t31_summary["best_ml_lookbacks"]["XGBoost"]),
             t31_metrics.loc["XGBoost"].to_dict(),
             t31_preds["pred_XGBoost"].to_numpy(dtype=np.float64),
-            f"GBR fallback L*={t31_summary['best_ml_lookbacks']['XGBoost']} | DA_bin={t31_metrics.loc['XGBoost', 'da_binary']*100:.1f}%",
+            f"{t31_summary.get('ml_backends', {}).get('XGBoost', 'xgboost.XGBRegressor')} L*={t31_summary['best_ml_lookbacks']['XGBoost']} | DA_bin={t31_metrics.loc['XGBoost', 'da_binary']*100:.1f}%",
         ),
         (
             "EXP-06",
@@ -479,7 +479,9 @@ def main() -> None:
             "range": "Ke_Hoach_Cong_Viec!Q13:Q18",
             "data": [
                 ["Hoan thanh T3.1: ARIMA(2,1,2) RMSE=441.57, SARIMA RMSE=441.06 (experiments/baselines/)"],
-                ["Hoan thanh T3.2-ML: RF RMSE=682.53 (DA3=40.6%), GBR fallback=968.26, SVR=6150.60"],
+                [
+                    f"Hoan thanh T3.2-ML: RF RMSE={t31_metrics.loc['RandomForest', 'rmse']:.2f} (DA3={t31_metrics.loc['RandomForest', 'da_3class']*100:.1f}%), XGBRegressor={t31_metrics.loc['XGBoost', 'rmse']:.2f}, SVR={t31_metrics.loc['SVR', 'rmse']:.2f}"
+                ],
                 ["Hoan thanh T3.2-DL: BiLSTM=438.46, GRU=439.11, 1D-CNN=439.91, LSTM=440.94"],
                 ["Hoan thanh T3.4-DualBranch: Spatial TCN + VMD/WT BiLSTM + Attention (src/models/proposed/)"],
                 [
