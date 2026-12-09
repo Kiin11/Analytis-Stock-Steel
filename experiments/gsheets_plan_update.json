@@ -37,7 +37,7 @@
         "Hoan thanh T3.1: ARIMA(2,1,2) RMSE=441.57, SARIMA RMSE=441.06 (experiments/baselines/)"
       ],
       [
-        "Hoan thanh T3.2-ML: RF RMSE=682.53 (DA3=40.6%), GBR fallback=968.26, SVR=6150.60"
+        "Hoan thanh T3.2-ML: RF RMSE=682.53 (DA3=40.6%), XGBRegressor=1210.20, SVR=6150.60"
       ],
       [
         "Hoan thanh T3.2-DL: BiLSTM=438.46, GRU=439.11, 1D-CNN=439.91, LSTM=440.94"

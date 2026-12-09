@@ -462,6 +462,9 @@ def fit_validation_residual_booster(
     """Fit residual XGBoost strictly on out-of-training Validation residuals (Core Rule 5).
 
     Never trains on residuals generated from the DL model's own ``Train`` split.
+    Fits on VND-scale residuals ``r_val_vnd = y_val_true - y_val_pred`` so that L1
+    regularization (``reg_alpha=0.5``) operates on the natural VND gradient scale
+    rather than collapsing all tree splits to zero in ``[0, 1]`` MinMax space.
     Uses chronological 3-fold ``TimeSeriesSplit`` on ``Validation`` to select optimal
     shrinkage ``beta in {0.0, 0.1, 0.2, 0.3, 0.5}`` before predicting on ``Test``.
     """
@@ -485,41 +488,34 @@ def fit_validation_residual_booster(
         test_scaled_df, base_output.test_pred_vnd, test_curr, scaler_y
     )
 
-    val_pred_s = scaler_y.transform(base_output.val_pred_vnd.reshape(-1, 1)).ravel()
-    val_true_s = scaler_y.transform(val_true_vnd.reshape(-1, 1)).ravel()
-    test_pred_s = scaler_y.transform(base_output.test_pred_vnd.reshape(-1, 1)).ravel()
-    r_val_s = val_true_s - val_pred_s
+    r_val_vnd = val_true_vnd - base_output.val_pred_vnd
 
     # Chronological TimeSeriesSplit CV inside Validation to select residual shrinkage beta
     tscv = TimeSeriesSplit(n_splits=3)
-    oof_mask = np.zeros(len(r_val_s), dtype=bool)
-    oof_r_pred = np.zeros(len(r_val_s), dtype=np.float64)
+    oof_mask = np.zeros(len(r_val_vnd), dtype=bool)
+    oof_r_pred_vnd = np.zeros(len(r_val_vnd), dtype=np.float64)
     _, backend = _instantiate_residual_estimator(seed=seed)
 
     for tr_idx, va_idx in tscv.split(X_res_val):
         fold_est, _ = _instantiate_residual_estimator(seed=seed)
-        fold_est.fit(X_res_val[tr_idx], r_val_s[tr_idx])
-        oof_r_pred[va_idx] = fold_est.predict(X_res_val[va_idx])
+        fold_est.fit(X_res_val[tr_idx], r_val_vnd[tr_idx])
+        oof_r_pred_vnd[va_idx] = fold_est.predict(X_res_val[va_idx])
         oof_mask[va_idx] = True
 
     best_beta = 0.0
     best_oof_rmse = float("inf")
     for beta in (0.0, 0.1, 0.2, 0.3, 0.5):
-        cand_s = val_pred_s[oof_mask] + beta * oof_r_pred[oof_mask]
-        cand_vnd = inverse_transform_target(scaler_y, cand_s)
+        cand_vnd = base_output.val_pred_vnd[oof_mask] + beta * oof_r_pred_vnd[oof_mask]
         rmse = float(np.sqrt(np.mean((val_true_vnd[oof_mask] - cand_vnd) ** 2)))
         if rmse < best_oof_rmse:
             best_oof_rmse = rmse
             best_beta = beta
 
     final_est, backend = _instantiate_residual_estimator(seed=seed)
-    final_est.fit(X_res_val, r_val_s)
+    final_est.fit(X_res_val, r_val_vnd)
 
-    val_resid_pred_s = val_pred_s + best_beta * oof_r_pred
-    test_resid_pred_s = test_pred_s + best_beta * final_est.predict(X_res_test)
-
-    val_pred_vnd = inverse_transform_target(scaler_y, val_resid_pred_s)
-    test_pred_vnd = inverse_transform_target(scaler_y, test_resid_pred_s)
+    val_pred_vnd = base_output.val_pred_vnd + best_beta * oof_r_pred_vnd
+    test_pred_vnd = base_output.test_pred_vnd + best_beta * final_est.predict(X_res_test)
 
     val_metrics = evaluate_hpg_forecast(
         val_curr, val_true_vnd, val_pred_vnd, threshold=direction_threshold

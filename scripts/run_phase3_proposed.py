@@ -413,10 +413,11 @@ def run_phase3_proposed(
         ignore_index=True,
     )
 
-    # Also compute Sensitivity L=10 (EXP-16) and L=60 (EXP-17) using T3.5 tuned hyperparameters
+    # Compute complete Lookback Sensitivity L in {10, 20, 60} using T3.5 tuned hyperparameters
+    # (L=10 is EXP-11 reference; L=20 is EXP-16; L=60 is EXP-17)
     include_velocity = bool(tuned_proposed_cfg.get("include_decomp_velocity", True))
     sensitivity_rows: list[dict[str, Any]] = []
-    for win_len in (10, 60):
+    for win_len in (10, 20, 60):
         if win_len == best_L:
             sens_out = best_vmd_out
         else:

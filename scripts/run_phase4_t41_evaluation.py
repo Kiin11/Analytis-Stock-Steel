@@ -48,7 +48,7 @@ ORDERED_MODEL_META: list[tuple[str, str, str]] = [
     ("Ablation_wo_Attention", "EXP-13", "Ablation Study"),
     ("Ablation_wo_Spatial", "EXP-14", "Ablation Study"),
     ("Ablation_wo_Decomposition", "EXP-15", "Ablation Study"),
-    ("Sensitivity_VMD_L10", "EXP-16", "Sensitivity Analysis"),
+    ("Sensitivity_VMD_L20", "EXP-16", "Sensitivity Analysis"),
     ("Sensitivity_VMD_L60", "EXP-17", "Sensitivity Analysis"),
 ]
 

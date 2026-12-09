@@ -17,7 +17,7 @@
     "range": "Ket_Qua_Thi_Nghiem!U2:W2",
     "data": [
       [
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "Buy & Hold Test (2025-03-31..2026-06-29): Ret=16.62%, Sharpe=0.446, MDD=-21.81%"
       ]
@@ -66,8 +66,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T3:W3",
     "data": [
       [
-        "8,29",
-        "0079ea9",
+        "13,31",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "ARIMA(2, 1, 2) | DA_bin=47.1% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -116,8 +116,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T4:W4",
     "data": [
       [
-        "4,23",
-        "0079ea9",
+        "6,11",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "SARIMA(0, 1, 1)x(0, 0, 1, 5) | DA_bin=43.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -166,8 +166,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T5:W5",
     "data": [
       [
-        "0,06",
-        "0079ea9",
+        "0,09",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "RBF L*=20 | DA_bin=55.5% | BT Ret=18.52%, Sharpe=1.144, MDD=-0.25%, Trades=2"
       ]
@@ -216,8 +216,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T6:W6",
     "data": [
       [
-        "0,84",
-        "0079ea9",
+        "1,10",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "RF L*=20 | DA_bin=57.8% | BT Ret=14.23%, Sharpe=0.511, MDD=-16.09%, Trades=20"
       ]
@@ -266,10 +266,10 @@
     "range": "Ket_Qua_Thi_Nghiem!T7:W7",
     "data": [
       [
-        "3,11",
-        "0079ea9",
+        "1,86",
+        "7702b12",
         "Hoàn thành (Phase 4)",
-        "GBR fallback L*=10 | DA_bin=54.9% | BT Ret=5.68%, Sharpe=0.145, MDD=-7.12%, Trades=2"
+        "xgboost.XGBRegressor L*=10 | DA_bin=54.9% | BT Ret=5.68%, Sharpe=0.145, MDD=-7.12%, Trades=2"
       ]
     ]
   },
@@ -317,7 +317,7 @@
     "data": [
       [
         "4,47",
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "L*=10 | DA_bin=44.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -367,7 +367,7 @@
     "data": [
       [
         "10,78",
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "L*=20 | DA_bin=53.2% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -417,7 +417,7 @@
     "data": [
       [
         "8,82",
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "L*=10 | DA_bin=49.0% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -467,7 +467,7 @@
     "data": [
       [
         "8,65",
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "L*=20 | DA_bin=56.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -516,8 +516,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T12:W12",
     "data": [
       [
-        "12,02",
-        "0079ea9",
+        "15,35",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "Optuna-tuned WT L=10 | DA_bin=47.4% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -566,8 +566,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T13:W13",
     "data": [
       [
-        "7,38",
-        "0079ea9",
+        "10,23",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "Optuna-tuned VMD L*=10 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
       ]
@@ -578,9 +578,9 @@
     "range": "Ket_Qua_Thi_Nghiem!O14:S14",
     "data": [
       [
-        "33,40",
+        "17,95",
         "16,62",
-        "1,048",
+        "0,600",
         "-16,09",
         "0.15% mua / 0.25% ban"
       ]
@@ -600,14 +600,14 @@
     "range": "Ket_Qua_Thi_Nghiem!G14:N14",
     "data": [
       [
-        "445,45",
-        "308,43",
-        "1,341",
-        "0,9599",
+        "444,62",
+        "307,23",
+        "1,335",
+        "0,9600",
         "28,57",
-        "0,2150",
-        "-0,0150",
-        "1,0000"
+        "0,2176",
+        "-0,0121",
+        "0,2143"
       ]
     ]
   },
@@ -616,10 +616,10 @@
     "range": "Ket_Qua_Thi_Nghiem!T14:W14",
     "data": [
       [
-        "7,55",
-        "0079ea9",
+        "10,68",
+        "7702b12",
         "Hoàn thành (Phase 4)",
-        "XGBoost OOF/Val Residual beta=0.0 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
+        "XGBoost OOF/Val Residual beta=0.2 | DA_bin=54.9% | BT Ret=17.95%, Sharpe=0.600, MDD=-16.09%, Trades=4"
       ]
     ]
   },
@@ -666,8 +666,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T15:W15",
     "data": [
       [
-        "8,38",
-        "0079ea9",
+        "17,02",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "w/o Attention L=10 | DA_bin=55.5% | BT Ret=8.90%, Sharpe=0.288, MDD=-15.01%, Trades=4"
       ]
@@ -716,8 +716,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T16:W16",
     "data": [
       [
-        "6,23",
-        "0079ea9",
+        "10,98",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "w/o Spatial L=10 | DA_bin=44.8% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -766,8 +766,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T17:W17",
     "data": [
       [
-        "6,81",
-        "0079ea9",
+        "12,80",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "w/o Decomp L=10 | DA_bin=44.8% | BT Ret=22.79%, Sharpe=0.626, MDD=-16.46%, Trades=1"
       ]
@@ -778,10 +778,10 @@
     "range": "Ket_Qua_Thi_Nghiem!O18:S18",
     "data": [
       [
-        "33,40",
+        "0,00",
         "16,62",
-        "1,048",
-        "-16,09",
+        "0,000",
+        "0,00",
         "0.15% mua / 0.25% ban"
       ]
     ]
@@ -791,7 +791,7 @@
     "range": "Ket_Qua_Thi_Nghiem!E18",
     "data": [
       [
-        "10"
+        "20"
       ]
     ]
   },
@@ -800,14 +800,14 @@
     "range": "Ket_Qua_Thi_Nghiem!G18:N18",
     "data": [
       [
-        "445,45",
-        "308,43",
-        "1,341",
-        "0,9599",
-        "28,57",
-        "0,2150",
-        "-0,0150",
-        "1,0000"
+        "440,04",
+        "304,44",
+        "1,320",
+        "0,9608",
+        "27,92",
+        "0,1455",
+        "0,0000",
+        "0,1726"
       ]
     ]
   },
@@ -816,10 +816,10 @@
     "range": "Ket_Qua_Thi_Nghiem!T18:W18",
     "data": [
       [
-        "7,38",
-        "0079ea9",
+        "70,99",
+        "7702b12",
         "Hoàn thành (Phase 4)",
-        "Optuna-tuned VMD L=10 | DA_bin=54.9% | BT Ret=33.40%, Sharpe=1.048, MDD=-16.09%, Trades=2"
+        "Optuna-tuned VMD L=20 | DA_bin=56.5% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
     ]
   },
@@ -866,8 +866,8 @@
     "range": "Ket_Qua_Thi_Nghiem!T19:W19",
     "data": [
       [
-        "47,77",
-        "0079ea9",
+        "88,13",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "Optuna-tuned VMD L=60 | DA_bin=50.0% | BT Ret=0.00%, Sharpe=0.000, MDD=0.00%, Trades=0"
       ]
@@ -909,7 +909,7 @@
     "data": [
       [
         "4,37",
-        "0079ea9",
+        "7702b12",
         "Hoàn thành (Phase 4)",
         "OOS Pre-Crisis (<2021-09) | 2021-2022 Ret=23.10% vs B&H=-48.50% | 2022 Crash MDD=-1.23% vs B&H=-68.72%"
       ]
