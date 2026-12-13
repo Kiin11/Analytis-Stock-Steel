@@ -356,3 +356,126 @@
 2026-12-09 22:12:33 | INFO     | __main__ | Generated google_sheet_experiment_log.csv and batch JSON payloads (6 plan ops, 73 exp ops).
 2026-12-09 22:12:36 | INFO     | src.models.baselines.statistical | Selected ARIMA(1, 1, 1) on Train (AIC=920.83, BIC=930.20)
 2026-12-09 22:12:37 | INFO     | src.models.baselines.statistical | Selected SARIMA(1, 1, 0)x(1, 0, 0, 5) on Train (AIC=869.24, BIC=878.40)
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2018.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2019.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2020.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2021.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2022.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2023.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2024.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_2025.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Reading local CafeF Excel file: CafeF_LichSuGia_HOSE_HPG_20260101-20260630.xlsx
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Loaded 2112 rows for HPG from 9 CafeF Excel files (2018-01-02 -> 2026-06-30).
+2026-12-13 22:07:46 | INFO     | src.etl.fetch_vn_equities | Saved HPG (2112 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_HPG.csv
+2026-12-13 22:07:47 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for HSG from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:47 | INFO     | src.etl.fetch_vn_equities | Saved HSG (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_HSG.csv
+2026-12-13 22:07:47 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for NKG from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:47 | INFO     | src.etl.fetch_vn_equities | Saved NKG (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_NKG.csv
+2026-12-13 22:07:48 | INFO     | src.etl.fetch_vn_equities | Fetched 2127 rows for VNINDEX from VNDIRECT (2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:48 | INFO     | src.etl.fetch_vn_equities | Saved VNINDEX (2127 rows) -> D:\github\Analytis-Stock-Steel\data\raw\equity_VNINDEX.csv
+2026-12-13 22:07:48 | INFO     | src.etl.fetch_vn_equities | Saved equity metadata -> D:\github\Analytis-Stock-Steel\data\raw\equities_sources_metadata.json
+2026-12-13 22:07:56 | INFO     | src.etl.fetch_global_macro | Fetched IRON_ORE via yfinance:TIO=F (2145 rows, 2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:58 | INFO     | src.etl.fetch_global_macro | Fetched COKING_COAL via sina_futures:JM0 (2068 rows, 2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:59 | INFO     | src.etl.fetch_global_macro | Fetched HRC_STEEL via yfinance:HRC=F (2144 rows, 2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:59 | INFO     | src.etl.fetch_global_macro | Fetched USDVND via yfinance:VND=X (2222 rows, 2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:59 | INFO     | src.etl.fetch_global_macro | Fetched DXY via yfinance:DX-Y.NYB (2146 rows, 2017-12-15 -> 2026-06-30).
+2026-12-13 22:07:59 | INFO     | src.etl.fetch_global_macro | Saved macro metadata -> D:\github\Analytis-Stock-Steel\data\raw\macro_sources_metadata.json
+2026-12-13 22:08:24 | INFO     | src.features.technical_indicators | Loaded 2112 rows from D:\github\Analytis-Stock-Steel\data\processed\master_dataset.parquet.
+2026-12-13 22:08:24 | WARNING  | src.features.technical_indicators | Detected 4 historical sessions where hpg_open lies outside [hpg_low, hpg_high] (source CafeF quirk; ATR/Stochastic use High/Low/Close only).
+2026-12-13 22:08:24 | INFO     | src.features.technical_indicators | Dropped 59 warm-up rows; remaining clean rows: 2053.
+2026-12-13 22:08:24 | INFO     | src.features.technical_indicators | Saved Phase 2 features (2053 rows, 42 model features) -> D:\github\Analytis-Stock-Steel\data\processed\features.parquet
+2026-12-13 22:08:32 | INFO     | src.features.stationarity | Saved ACF/PACF panel plot -> D:\github\Analytis-Stock-Steel\experiments\stationarity\hpg_acf_pacf.png
+2026-12-13 22:08:33 | INFO     | src.features.stationarity | Saved HPG price & log-return overview plot -> D:\github\Analytis-Stock-Steel\experiments\stationarity\hpg_price_and_return_series.png
+2026-12-13 22:08:33 | INFO     | src.features.stationarity | Stationarity analysis complete -> D:\github\Analytis-Stock-Steel\experiments\stationarity (ADF p-value hpg_close=0.6478, hpg_log_return=0)
+2026-12-13 22:08:37 | INFO     | src.features.splitter | Saved temporal splits & scalers -> D:\github\Analytis-Stock-Steel\data\processed\splits (Train=1436, Val=308, Test=308)
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached WT (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L20_887f702bd822.npz
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached WT (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L60_6f2c6aec9252.npz
+2026-12-13 22:08:42 | INFO     | src.features.decomposition | Loaded cached VMD (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-13 22:08:44 | INFO     | src.features.decomposition | Saved WT vs VMD comparison plot -> D:\github\Analytis-Stock-Steel\experiments\decomposition\wt_vs_vmd_sample_window.png
+2026-12-13 22:08:44 | INFO     | src.features.decomposition | Decomposition benchmark complete -> D:\github\Analytis-Stock-Steel\experiments\decomposition\decomposition_benchmark.csv
+2026-12-13 22:09:10 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-13 22:09:11 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-13 22:09:13 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-13 22:09:35 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-13 22:10:05 | INFO     | __main__ | Running Task T3.1 Statistical Baselines (Naive_RW, ARIMA, SARIMA)...
+2026-12-13 22:10:05 | INFO     | src.models.baselines.statistical | Selected ARIMA(2, 1, 2) on Train (AIC=20748.59, BIC=20780.19)
+2026-12-13 22:10:07 | INFO     | src.models.baselines.statistical | Selected SARIMA(0, 1, 1)x(0, 0, 1, 5) on Train (AIC=20696.93, BIC=20717.98)
+2026-12-13 22:10:28 | INFO     | __main__ | Running Task T3.1 Classical ML Baselines (SVR, RandomForest, XGBoost)...
+2026-12-13 22:10:35 | INFO     | src.models.baselines.ml_models | Selected best look-back for SVR         : L*=20 | Val_RMSE=2109.12 VND | Test_RMSE=6150.60 VND
+2026-12-13 22:10:45 | INFO     | src.models.baselines.ml_models | Selected best look-back for RandomForest: L*=20 | Val_RMSE=646.82 VND | Test_RMSE=682.53 VND
+2026-12-13 22:10:45 | INFO     | src.models.baselines.ml_models | Selected best look-back for XGBoost     : L*=10 | Val_RMSE=642.85 VND | Test_RMSE=1210.20 VND
+2026-12-13 22:10:46 | INFO     | __main__ | Phase 3 Task T3.1 complete -> D:\github\Analytis-Stock-Steel\experiments\baselines
+2026-12-13 22:10:46 | INFO     | __main__ | Naive_RW     | RMSE= 440.33 | MAE= 305.00 | MAPE=1.323% | R2=0.9608 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.5046
+2026-12-13 22:10:46 | INFO     | __main__ | SARIMA       | RMSE= 441.06 | MAE= 307.24 | MAPE=1.332% | R2=0.9607 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.7662
+2026-12-13 22:10:46 | INFO     | __main__ | ARIMA        | RMSE= 441.57 | MAE= 307.33 | MAPE=1.333% | R2=0.9606 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=1.0000
+2026-12-13 22:10:46 | INFO     | __main__ | RandomForest | RMSE= 682.53 | MAE= 552.14 | MAPE=2.369% | R2=0.9058 | DA3=0.406 | F1=0.307 | MCC=0.117 | DM_p(vs ARIMA)=0.0000
+2026-12-13 22:10:46 | INFO     | __main__ | XGBoost      | RMSE=1210.20 | MAE=1098.17 | MAPE=4.634% | R2=0.7039 | DA3=0.360 | F1=0.177 | MCC=-0.032 | DM_p(vs ARIMA)=0.0000
+2026-12-13 22:10:46 | INFO     | __main__ | SVR          | RMSE=6150.60 | MAE=5722.50 | MAPE=23.906% | R2=-6.6492 | DA3=0.367 | F1=0.184 | MCC=0.050 | DM_p(vs ARIMA)=0.0000
+2026-12-13 22:12:56 | INFO     | __main__ | Running Task T3.2 Single DL Baselines (LSTM, BiLSTM, GRU, 1D-CNN)...
+2026-12-13 22:13:04 | INFO     | src.models.baselines.dl_single | LSTM    | L=10 | BestEpoch=10 | Val_RMSE= 259.65 VND | Test_RMSE= 440.94 VND | 5.91s
+2026-12-13 22:13:14 | INFO     | src.models.baselines.dl_single | BiLSTM  | L=10 | BestEpoch=11 | Val_RMSE= 258.79 VND | Test_RMSE= 439.69 VND | 10.28s
+2026-12-13 22:13:28 | INFO     | src.models.baselines.dl_single | GRU     | L=10 | BestEpoch=19 | Val_RMSE= 258.85 VND | Test_RMSE= 439.11 VND | 13.89s
+2026-12-13 22:13:33 | INFO     | src.models.baselines.dl_single | 1D-CNN  | L=10 | BestEpoch=17 | Val_RMSE= 258.86 VND | Test_RMSE= 439.45 VND | 5.58s
+2026-12-13 22:13:45 | INFO     | src.models.baselines.dl_single | LSTM    | L=20 | BestEpoch=26 | Val_RMSE= 260.08 VND | Test_RMSE= 439.85 VND | 11.56s
+2026-12-13 22:13:57 | INFO     | src.models.baselines.dl_single | BiLSTM  | L=20 | BestEpoch=10 | Val_RMSE= 258.72 VND | Test_RMSE= 438.46 VND | 11.77s
+2026-12-13 22:14:20 | INFO     | src.models.baselines.dl_single | GRU     | L=20 | BestEpoch=30 | Val_RMSE= 259.39 VND | Test_RMSE= 440.31 VND | 22.73s
+2026-12-13 22:14:29 | INFO     | src.models.baselines.dl_single | 1D-CNN  | L=20 | BestEpoch=31 | Val_RMSE= 258.58 VND | Test_RMSE= 439.91 VND | 9.58s
+2026-12-13 22:14:50 | INFO     | src.models.baselines.dl_single | LSTM    | L=60 | BestEpoch=22 | Val_RMSE= 259.78 VND | Test_RMSE= 439.74 VND | 20.87s
+2026-12-13 22:15:15 | INFO     | src.models.baselines.dl_single | BiLSTM  | L=60 | BestEpoch= 8 | Val_RMSE= 259.79 VND | Test_RMSE= 440.78 VND | 25.06s
+2026-12-13 22:16:05 | INFO     | src.models.baselines.dl_single | GRU     | L=60 | BestEpoch=24 | Val_RMSE= 259.32 VND | Test_RMSE= 438.77 VND | 49.81s
+2026-12-13 22:16:12 | INFO     | src.models.baselines.dl_single | 1D-CNN  | L=60 | BestEpoch=10 | Val_RMSE= 263.25 VND | Test_RMSE= 439.87 VND | 6.97s
+2026-12-13 22:16:12 | INFO     | src.models.baselines.dl_single | Selected best look-back for LSTM   : L*=10 (epoch=10) | Val_RMSE=259.65 | Test_RMSE=440.94
+2026-12-13 22:16:12 | INFO     | src.models.baselines.dl_single | Selected best look-back for BiLSTM : L*=20 (epoch=10) | Val_RMSE=258.72 | Test_RMSE=438.46
+2026-12-13 22:16:12 | INFO     | src.models.baselines.dl_single | Selected best look-back for GRU    : L*=10 (epoch=19) | Val_RMSE=258.85 | Test_RMSE=439.11
+2026-12-13 22:16:12 | INFO     | src.models.baselines.dl_single | Selected best look-back for 1D-CNN : L*=20 (epoch=31) | Val_RMSE=258.58 | Test_RMSE=439.91
+2026-12-13 22:16:14 | INFO     | __main__ | Phase 3 Task T3.2 complete -> D:\github\Analytis-Stock-Steel\experiments\baselines
+2026-12-13 22:16:14 | INFO     | __main__ | BiLSTM  | L=20, epoch=10 | RMSE= 438.46 | MAE= 304.60 | MAPE=1.321% | R2=0.9611 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.1409
+2026-12-13 22:16:14 | INFO     | __main__ | GRU     | L=10, epoch=19 | RMSE= 439.11 | MAE= 305.75 | MAPE=1.327% | R2=0.9610 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.3122
+2026-12-13 22:16:14 | INFO     | __main__ | 1D-CNN  | L=20, epoch=31 | RMSE= 439.91 | MAE= 302.74 | MAPE=1.312% | R2=0.9609 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.5896
+2026-12-13 22:16:14 | INFO     | __main__ | LSTM    | L=10, epoch=10 | RMSE= 440.94 | MAE= 309.47 | MAPE=1.342% | R2=0.9607 | DA3=0.279 | F1=0.146 | MCC=0.000 | DM_p(vs ARIMA)=0.8139
+2026-12-13 22:17:22 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:17:22 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-13 22:17:22 | INFO     | src.features.decomposition | Loaded cached VMD (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-13 22:17:23 | INFO     | src.models.proposed.optuna_tuner | Running Task T3.5 Optuna study (30 trials, SQLite=D:\github\Analytis-Stock-Steel\experiments\proposed\optuna_study.db)...
+2026-12-13 22:24:23 | INFO     | src.models.proposed.optuna_tuner | Optuna T3.5 complete in 420.4s | Completed=25, Pruned=5 | Best Trial #17 Val_RMSE=256.93 | {'window_size': 10, 'learning_rate': 0.004703957147121416, 'spatial_cnn_filters': 96, 'temporal_lstm_hidden': 64, 'dropout': 0.21698456001839778, 'batch_size': 64}
+2026-12-13 22:24:23 | INFO     | __main__ | Running Task T3.6 Ablation Study using T3.5 best config (L*=10)...
+2026-12-13 22:24:23 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-13 22:24:33 | INFO     | src.models.proposed.dual_branch_net | Grid WT   | L=10 | Epoch= 5 | Val_RMSE= 259.08 | Test_RMSE= 439.44 | DA_bin=0.474 | 9.45s
+2026-12-13 22:24:33 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:24:41 | INFO     | src.models.proposed.dual_branch_net | Grid VMD  | L=10 | Epoch= 3 | Val_RMSE= 257.40 | Test_RMSE= 445.45 | DA_bin=0.549 | 7.66s
+2026-12-13 22:24:41 | INFO     | src.models.proposed.dual_branch_net | Selected optimal Proposed configuration on Validation: VMD (L*=10, Val_RMSE=257.40 VND)
+2026-12-13 22:24:41 | INFO     | src.models.proposed.dual_branch_net | Proposed_Full_VMD          | Val_RMSE= 257.40 | Test_RMSE= 445.45 | DA3=0.286 | DA_bin=0.549 | MCC=-0.015
+2026-12-13 22:24:41 | INFO     | src.models.proposed.dual_branch_net | Proposed_Full_WT           | Val_RMSE= 259.08 | Test_RMSE= 439.44 | DA3=0.279 | DA_bin=0.474 | MCC=0.000
+2026-12-13 22:24:41 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:24:49 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Attention      | Val_RMSE= 267.48 | Test_RMSE= 455.72 | DA3=0.299 | DA_bin=0.555 | MCC=0.020
+2026-12-13 22:24:49 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:24:56 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Spatial        | Val_RMSE= 259.59 | Test_RMSE= 440.22 | DA3=0.279 | DA_bin=0.448 | MCC=0.000
+2026-12-13 22:25:03 | INFO     | src.models.proposed.dual_branch_net | Ablation_wo_Decomposition  | Val_RMSE= 261.61 | Test_RMSE= 441.02 | DA3=0.282 | DA_bin=0.448 | MCC=0.046
+2026-12-13 22:25:03 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.2 | Val_RMSE=257.30 -> Test_RMSE=444.62 | DA_bin=0.549
+2026-12-13 22:25:03 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-13 22:25:31 | INFO     | src.features.decomposition | Loaded cached VMD (L=60) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L60_21aaef298baa.npz
+2026-12-13 22:26:19 | INFO     | __main__ | Phase 3 Tasks T3.5 & T3.6 complete -> D:\github\Analytis-Stock-Steel\experiments\proposed
+2026-12-13 22:29:22 | INFO     | __main__ | Proposed_Full_WT           | RMSE= 439.44 | MAE= 305.19 | MAPE=1.324% | R2=0.9610 | DA3=0.279 | DA_bin=0.474 | MCC=0.000 | DM_p(vs BiLSTM)=0.5625
+2026-12-13 22:29:22 | INFO     | __main__ | Ablation_wo_Spatial        | RMSE= 440.22 | MAE= 305.66 | MAPE=1.326% | R2=0.9608 | DA3=0.279 | DA_bin=0.448 | MCC=0.000 | DM_p(vs BiLSTM)=0.2488
+2026-12-13 22:29:22 | INFO     | __main__ | Ablation_wo_Decomposition  | RMSE= 441.02 | MAE= 310.03 | MAPE=1.346% | R2=0.9607 | DA3=0.282 | DA_bin=0.448 | MCC=0.046 | DM_p(vs BiLSTM)=0.3225
+2026-12-13 22:29:22 | INFO     | __main__ | Proposed_VMD_Residual      | RMSE= 444.62 | MAE= 307.23 | MAPE=1.335% | R2=0.9600 | DA3=0.286 | DA_bin=0.549 | MCC=-0.012 | DM_p(vs BiLSTM)=0.0872
+2026-12-13 22:29:22 | INFO     | __main__ | Proposed_Full_VMD          | RMSE= 445.45 | MAE= 308.43 | MAPE=1.341% | R2=0.9599 | DA3=0.286 | DA_bin=0.549 | MCC=-0.015 | DM_p(vs BiLSTM)=0.0550
+2026-12-13 22:29:22 | INFO     | __main__ | Ablation_wo_Attention      | RMSE= 455.72 | MAE= 314.06 | MAPE=1.359% | R2=0.9580 | DA3=0.299 | DA_bin=0.555 | MCC=0.020 | DM_p(vs BiLSTM)=0.0116
+2026-12-13 22:29:48 | INFO     | src.models.baselines.statistical | Selected ARIMA(1, 1, 1) on Train (AIC=920.83, BIC=930.20)
+2026-12-13 22:29:49 | INFO     | src.models.baselines.statistical | Selected SARIMA(1, 1, 0)x(1, 0, 0, 5) on Train (AIC=869.24, BIC=878.40)
+2026-12-13 22:29:57 | INFO     | src.features.decomposition | Loaded cached WT (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L20_887f702bd822.npz
+2026-12-13 22:29:57 | INFO     | src.features.decomposition | Loaded cached VMD (L=20) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L20_898a7730e23b.npz
+2026-12-13 22:29:57 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-13 22:29:59 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-13 22:29:59 | INFO     | src.features.decomposition | Loaded cached WT (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\wt_L10_04d38e2cf7ef.npz
+2026-12-13 22:29:59 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:30:01 | INFO     | src.models.proposed.optuna_tuner | EXP-12 Residual Booster (xgboost.XGBRegressor) | beta=0.5 | Val_RMSE=331.42 -> Test_RMSE=448.90 | DA_bin=0.545
+2026-12-13 22:30:11 | INFO     | __main__ | Task T4.1 complete: 18 models evaluated in VND, DM p<0.05 (VMD better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention']; WT better vs ['SVR', 'RandomForest', 'XGBoost', 'Ablation_wo_Attention'])
+2026-12-13 22:30:20 | INFO     | __main__ | Task T4.2 complete | Buy&Hold Ret=16.62% MDD=-21.81% Sharpe=0.446 | Proposed_VMD Ret=33.40% MDD=-16.09% Sharpe=1.048 Trades=2 T25_blocked=0
+2026-12-13 22:30:31 | INFO     | src.backtesting.crisis_analysis | Training Zero-Leakage Pre-Crisis Proposed_Full_VMD (L=10, Train=2018-04-04..2021-02-26 [716], Val=2021-03-01..2021-08-31 [129], Crisis=2021-09-01..2022-12-30 [335])
+2026-12-13 22:30:37 | INFO     | src.features.decomposition | Loaded cached VMD (L=10) <- D:\github\Analytis-Stock-Steel\data\decomposed\vmd_L10_5d5b310b3cac.npz
+2026-12-13 22:31:02 | INFO     | __main__ | Task T4.3 complete | EXP-18 Crisis Ret=23.10% (B&H=-48.50%), MDD=-1.23% (B&H=-72.45%) | Top SHAP=ema_10
+2026-12-13 22:31:04 | INFO     | __main__ | Generated google_sheet_experiment_log.csv and batch JSON payloads (6 plan ops, 73 exp ops).

@@ -19,7 +19,6 @@ import pandas as pd
 import seaborn as sns
 import torch
 import yaml
-from sklearn.ensemble import GradientBoostingRegressor
 from sklearn.model_selection import TimeSeriesSplit
 from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
@@ -424,33 +423,27 @@ def _build_residual_features(
 
 
 def _instantiate_residual_estimator(seed: int = 42) -> tuple[Any, str]:
-    """Instantiate a strongly regularized XGBRegressor (or GradientBoosting fallback)."""
+    """Instantiate a strongly regularized XGBRegressor (no silent GBR fallback)."""
     try:
         from xgboost import XGBRegressor
+    except ImportError as exc:  # pragma: no cover
+        raise ImportError(
+            "xgboost is required for EXP-12 residual boosting; silent GBR fallback is disabled."
+        ) from exc
 
-        est = XGBRegressor(
-            n_estimators=80,
-            learning_rate=0.03,
-            max_depth=2,
-            subsample=0.8,
-            colsample_bytree=0.8,
-            reg_alpha=0.5,
-            reg_lambda=5.0,
-            min_child_weight=10,
-            random_state=seed,
-            n_jobs=1,
-        )
-        return est, "xgboost.XGBRegressor"
-    except ImportError:  # pragma: no cover
-        est = GradientBoostingRegressor(
-            n_estimators=80,
-            learning_rate=0.03,
-            max_depth=2,
-            subsample=0.8,
-            min_samples_leaf=10,
-            random_state=seed,
-        )
-        return est, "sklearn.ensemble.GradientBoostingRegressor"
+    est = XGBRegressor(
+        n_estimators=80,
+        learning_rate=0.03,
+        max_depth=2,
+        subsample=0.8,
+        colsample_bytree=0.8,
+        reg_alpha=0.5,
+        reg_lambda=5.0,
+        min_child_weight=10,
+        random_state=seed,
+        n_jobs=1,
+    )
+    return est, "xgboost.XGBRegressor"
 
 
 def fit_validation_residual_booster(

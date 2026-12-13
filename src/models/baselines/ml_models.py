@@ -8,7 +8,7 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import GradientBoostingRegressor, RandomForestRegressor
+from sklearn.ensemble import RandomForestRegressor
 from sklearn.inspection import permutation_importance
 from sklearn.svm import SVR
 
@@ -322,20 +322,10 @@ def build_ml_baseline_regressors(
             n_jobs=1,
         )
         backends["XGBoost"] = "xgboost.XGBRegressor"
-    except ImportError:
-        logger.warning(
-            "xgboost package is not installed; falling back to "
-            "sklearn.ensemble.GradientBoostingRegressor for the XGBoost baseline slot."
-        )
-        models["XGBoost"] = GradientBoostingRegressor(
-            n_estimators=int(xgb_cfg.get("n_estimators", 300)),
-            learning_rate=float(xgb_cfg.get("learning_rate", 0.03)),
-            max_depth=int(xgb_cfg.get("max_depth", 4)),
-            subsample=float(xgb_cfg.get("subsample", 0.8)),
-            min_samples_leaf=int(xgb_cfg.get("min_child_weight", 5)),
-            random_state=seed,
-        )
-        backends["XGBoost"] = "sklearn.ensemble.GradientBoostingRegressor (fallback)"
+    except ImportError as exc:
+        raise ImportError(
+            "xgboost is required for the XGBoost baseline (EXP-05); silent GBR fallback is disabled."
+        ) from exc
 
     return models, backends
 
