@@ -1,0 +1,4 @@
+strategy,ending_nav_vnd,net_return_pct,alpha_vs_bh_pct,sharpe_ratio,max_drawdown_pct,round_trips,win_rate_pct,total_friction_vnd,idle_cash_ratio_pct
+Proposed_Full_VMD (100M HOSE),99835000.0,-0.17,13.44,-38.5,-0.17,0,0.0,165000.0,100.0
+Buy & Hold HPG (Lot-100),86398070.2,-13.6,0.0,-1.443,-16.28,1,0.0,581929.8,1.55
+VN-Index (Benchmark),89763336.74,-10.24,3.37,-1.585,-12.72,0,0.0,0.0,0.0

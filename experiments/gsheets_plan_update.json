@@ -72,7 +72,7 @@
     "range": "Ke_Hoach_Cong_Viec!Q19:Q20",
     "data": [
       [
-        "Hoan thanh T4.1: Du 17 EXP inverse_transform VND (.npy/CSV), DM Test p<0.05 (vs w/o Attn p=0.0321, RF p=2.43e-14, XGB p=1.43e-30, SVR p=7.84e-92)"
+        "Hoan thanh T4.1: Du 17 EXP inverse_transform VND (.npy/CSV), DM Test p<0.05 (vs w/o Attn p=0.0321, RF p=2.43e-14, XGB p=2.98e-51, SVR p=7.84e-92)"
       ],
       [
         "Hoan thanh T4.2: Backtest T+2.5 & phi 0.15%/0.25% (stress 0.30%): Proposed_Full_VMD Ret=33.40% (Sharpe=1.048, MDD=-16.09%) vs Buy&Hold Ret=16.62% (Sharpe=0.446, MDD=-21.81%)"

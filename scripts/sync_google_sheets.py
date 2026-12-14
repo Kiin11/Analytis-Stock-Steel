@@ -497,6 +497,7 @@ def main() -> None:
     if bt_by_run_id:
         bh_row = bt_by_run_id["EXP-00"]
         vmd_row = bt_by_run_id["EXP-11"]
+        dm_by_id = {r["run_id"]: r["dm_pvalue_vs_proposed"] for r in csv_records}
         plan_batch_ops.extend(
             [
                 {
@@ -509,7 +510,7 @@ def main() -> None:
                     "range": "Ke_Hoach_Cong_Viec!Q19:Q20",
                     "data": [
                         [
-                            "Hoan thanh T4.1: Du 17 EXP inverse_transform VND (.npy/CSV), DM Test p<0.05 (vs w/o Attn p=0.0321, RF p=2.43e-14, XGB p=1.43e-30, SVR p=7.84e-92)"
+                            f"Hoan thanh T4.1: Du 17 EXP inverse_transform VND (.npy/CSV), DM Test p<0.05 (vs w/o Attn p={dm_by_id.get('EXP-13', 'N/A')}, RF p={dm_by_id.get('EXP-04', 'N/A')}, XGB p={dm_by_id.get('EXP-05', 'N/A')}, SVR p={dm_by_id.get('EXP-03', 'N/A')})"
                         ],
                         [
                             f"Hoan thanh T4.2: Backtest T+2.5 & phi 0.15%/0.25% (stress 0.30%): Proposed_Full_VMD Ret={float(vmd_row['cumulative_return_pct']):.2f}% (Sharpe={float(vmd_row['sharpe_ratio']):.3f}, MDD={float(vmd_row['max_drawdown_pct']):.2f}%) vs Buy&Hold Ret={float(bh_row['cumulative_return_pct']):.2f}% (Sharpe={float(bh_row['sharpe_ratio']):.3f}, MDD={float(bh_row['max_drawdown_pct']):.2f}%)"
