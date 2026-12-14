@@ -18,5 +18,7 @@ pyarrow>=15.0.0
 requests>=2.31.0
 pytest>=8.0.0
 ruff>=0.4.0
-# Optional (uncomment to enable XGBoost models):
-# xgboost>=2.0.0
+xgboost>=2.0.0
+torch>=2.1.0
+optuna>=3.6.0
+shap>=0.45.0
